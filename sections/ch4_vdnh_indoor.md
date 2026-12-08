@@ -39,11 +39,9 @@ By end of VDNH, you should have access to Frostbite from the NORA terminal. **Re
 
 Enable **subtitle background** (added Patch 1.3.4, Settings > Accessibility) if not already done — Char-les's banter overlaps with environmental dialogue in the VDNH indoor zones.
 
-## Encounter notes [enemy-tier: 3+ · spoiler: story]
+## Encounter notes [enemy-tier: 1+ · spoiler: progression]
 
-_[Encounter information for VDNH hidden at current enemy tier (0). Raise enemy tier to 3+ to receive tips.]_
-
-_source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
+_[Encounter information for VDNH hidden at current enemy tier (0). Raise enemy tier to 1+ to receive tips.]_
 
 ## Lore context [category: lore · spoiler: story]
 

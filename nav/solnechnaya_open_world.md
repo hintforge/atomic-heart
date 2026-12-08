@@ -24,7 +24,7 @@
 | Landmark | Nav purpose |
 |---|---|
 | Monorail Station | Near spawn / map center |
-| Arena | Arena zone gate |
+| Arena | HOG-7 arena zone gate — _enemy-tier: 2_ |
 | Boat Station / lake dock | Near TG6 drainage pipe, HAWK relay |
 | Kollektiv Complex | Giant Worker-and-Kolkhoz-Woman statue + dam; near TG9 |
 | Worker-and-Kolkhoz-Woman statue | Western landmark |
@@ -36,12 +36,6 @@
 | Pavlov Bridge | North — Ch.5 entry (PERMANENT PoNR) |
 | Lighthouse | Far coast — Ch.6 |
 | TG hatches | TG1: blue-roof bunker W of Monorail (Volan tower nearby) · TG2: sewer near Boat Station · TG6: drainage pipe · TG8: inside Research Center · TG9: Kollektiv manhole · TG10: pigsty · TG11: across from Theater · TG12: beach cave |
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-Arena: HOG-7 arena zone gate. _enemy-tier: 3_
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
 
 ## Chapter 3 Story Progression
 
@@ -57,25 +51,16 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 | TG1 | Volan camera (white spiral-staircase tower) → blue-roof bunker hatch | Ch.3 onward |
 | TG2 | Camera tower hijack → opens sewer pipe near Boat Station | Ch.3 onward |
 | TG6 | Volan camera hack (tower across the lake) → drainage pipe | Ch.3 onward |
-| TG9 | Light 4 sewer boilers via manhole (see enemy note below) → HAWK reactivates → camera hijack reveals Lenin-statue shack | Ch.3 onward |
+| TG9 | Clear sprout infestation (4 sewer boilers via manhole) → HAWK reactivates → camera hijack reveals Lenin-statue shack | Ch.3 onward |
 | TG10 | Volan hack → pigsty hatch | Ch.3 onward |
 | TG11 | HAWK maintenance + zipline + Key Disk + combination lock | Ch.4+ (post-Theater stage, before bridge PoNR) |
 | TG8 | Three Volan cameras (inside Sechenov Research Center area) | **Ch.4 only** — before Theater PoNR (**MISSABLE**) |
 | TG12 | Beach cave — energy barrier drops during Hospital quest | **Ch.5 only** — before Lighthouse PoNR (**MISSABLE**) |
 
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
 ## Common Confusions
 
 - Cameras trigger respawning robots until disabled at the nearest HAWK relay.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
-
 - There is no in-game fast travel during normal play — drive or run.
 - Vehicles respawn at parking spots; if a car is destroyed, find the nearest parking area.
 
 _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-Enemy note: lighting the TG9 sewer boilers clears a sprout infestation.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_

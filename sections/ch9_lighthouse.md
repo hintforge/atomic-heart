@@ -1,4 +1,4 @@
-# Ch.9 — Lighthouse, Academy of Consequences
+# Ch.9 — Lighthouse, Dewdrop, Academy of Consequences
 
 **status:** research-integrated
 **zones:** `lighthouse_approach`, `academy_underwater_elevator`, `academy_of_consequences`
@@ -39,14 +39,10 @@ Before triggering "Sky's the Limit":
 
 ## Main path summary
 
-After triggering "Sky's the Limit": Beach + Lighthouse approach → one-way underwater elevator (linear narrative zone — no combat, long atmospheric ride) → Kollektiv 2.0 test cells → Granny Zina's armory.
+After triggering "Sky's the Limit": Beach + Lighthouse approach → progression gate encounter → one-way underwater elevator (linear narrative zone — no combat, long atmospheric ride) → Kollektiv 2.0 test cells → Granny Zina's armory.
 
 _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: late-game_
 [Confirmed: walkthroughs.games, StopGame, Fandom]
-
-A progression gate encounter sits between the Beach + Lighthouse approach and the underwater elevator.
-
-_source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: late-game_
 
 ## Underwater elevator
 
@@ -60,13 +56,9 @@ The underwater elevator sequence is a long cinematic ride with environmental sto
 
 Before "Sky's the Limit," assemble your final loadout. Community recommended final kit: Zvezdochka (max) + Kalash (max) + Electro (max) + Fat Boy + Railgun + Polymer Shield + Mass TK ability slots. See `items/builds.md` Build D for the Twins-specific configuration.
 
-_source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
+## Encounter information [enemy-tier: 1+ · spoiler: late-game]
 
-## Encounter information [enemy-tier: 3+ · spoiler: story]
-
-_[Lighthouse encounter information hidden at current enemy tier (0). Raise enemy tier to 3 to access this chapter's boss encounter tips (boss name: Dewdrop).]_
-
-_source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
+_[Lighthouse encounter information hidden at current enemy tier (0). Raise enemy tier to access Dewdrop encounter tips.]_
 
 ## Lore context [category: lore · spoiler: late-game + story]
 

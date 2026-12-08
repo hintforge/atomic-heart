@@ -1,7 +1,7 @@
 # Trapped in Limbo -- DLC Zone Gate List (DLC #2)
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-06-05
 **zone-id:** limbo_hub, limbo_avenue_of_speed, limbo_plateau_of_responsibility, limbo_tower_of_memory, limbo_cliff_of_perseverance, limbo_goose_finale
 **parent chapter:** Trapped in Limbo DLC -- full DLC scope
 **zone type:** hub / indoor-linear / indoor-branching
@@ -32,9 +32,7 @@ All four P1-identified zone IDs confirmed verbatim by in-game achievement text.
 
 Main Menu → New Game → "Trapped in Limbo: Play" → difficulty. No base-game save needed; fully isolated save slot. Story prerequisite is narrative-only (follows base game's "longer" ending; see the story note below) -- no save import required. The DLC does **not** modify the base-game zone graph; inventory cannot be transferred in either direction (except 7 weapon skins -- see Carry-over below).
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:trapped-in-limbo_
-
-Entry-point story note (spoiler story, boss names from enemy-tier 3, `warning_tiers.md`): the base game's "longer" ending that this DLC follows is the one where P-3 shoots Sechenov and is betrayed by CHAR-les.
+Entry-point story note (spoiler story): the base game's "longer" ending that this DLC follows is the one where P-3 shoots Sechenov and is betrayed by CHAR-les.
 
 _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
@@ -91,22 +89,12 @@ Combat arenas are interspersed but represent ~10% of gameplay. Falling/dying in 
 
 | Content name | Type | Parent zone | Unlock condition | Access window | Recommended point | Failure mode |
 |---|---|---|---|---|---|---|
-| Gold coins (76 + bonus 77th) | Collectible currency | All levels | Found on routes / casino (more: see below) | Replayable any time | Collect across multiple passes | Missable in single pass but levels replayable |
+| Gold coins (76 + bonus 77th) | Collectible currency | All levels | Found on routes / casino / boss arenas | Replayable any time | Collect across multiple passes | Missable in single pass but levels replayable |
 | Apples (3,826 total) | Upgrade resource | All levels | Collected on routes; farmable in Avenue of Speed DASH | Replayable | Farm at first slide level | Not permanently missable |
 | Chirpers (Щебетари) | Collectible audio | Levels | Exploration | Replayable | As encountered | Not permanently missable |
+| Pears (Груши) | Collectible | Levels / arenas | Boss arenas | Replayable | -- | -- |
 | 7 weapon skins | Cosmetic reward | Auntie Motya shop | Buy with gold coins | Any time | After coin collection | **Usable in base campaign** |
 | Slot machine items | Reward | Hub / casino | Spend coins | Any time | -- | Achievement "The Casino Isn't Always in the Black" |
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:trapped-in-limbo_
-
-The boss-arena content is listed separately (boss existence from enemy-tier 2, `warning_tiers.md`):
-
-| Content name | Type | Parent zone | Unlock condition | Access window | Recommended point | Failure mode |
-|---|---|---|---|---|---|---|
-| Gold coins (part of the 76 + bonus 77th) | Collectible currency | Boss arenas | Found in boss arenas | Replayable any time | -- | -- |
-| Pears (Груши) | Collectible | Levels / arenas | Boss arenas | Replayable | -- | -- |
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:trapped-in-limbo_
 
 [Confirmed: multiple sources]
 
@@ -126,20 +114,14 @@ No permanently missable content -- all levels are replayable from the hub. Coins
 
 For achievement missables (e.g. "Conservationist" -- get a gold coin without shooting the Pchela), see `../achievements.md`.
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:trapped-in-limbo_
-
 ## Story connection
 
 [spoiler: dlc:trapped-in-limbo]
 
 Follows the base game's "longer" canon ending: P-3 defeats the Twins, shoots Sechenov, learns CHAR-les (Chariton Zakharov / HRAZ) was the true mastermind, and is betrayed -- CHAR-les stuns him, exits the glove, merges with the Jelly-Man, and traps P-3 in Limbo as "Pushistov." Ekaterina/Katya (Blesna) appears as a Polymer Teardrop to guide him; she reveals Sechenov also survived in Limbo. P-3 recovers memories and escapes, vowing vengeance on Chariton.
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:trapped-in-limbo_
-
 Community claim "destroys the alt universe where Charles wins" is NOT directly supported by sources -- sources describe escape and memory recovery only. [Hypothesis -- unverified]
 [Confirmed for core narrative: multiple sources, 2 languages]
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:trapped-in-limbo_
 
 ## The Talking Goose
 

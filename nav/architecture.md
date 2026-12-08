@@ -1,7 +1,7 @@
 # Atomic Heart — Zone Architecture
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-05-08
 **research_run:** P1 (Compass/Deep Research 2026-05-08)
 
 > Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning: lookahead PoNR warnings, backtrack queries, reachability checks, locks-and-keys. Per-zone gate lists live in `nav/<zone>.md` and reference this file's graph by edge ID. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion.
@@ -29,12 +29,10 @@ vector-extensions: puzzles, npcs, optional_zones, testing_grounds
 
 **Game-type label:** `hub-and-spoke-with-dungeons`
 The story alternates between two open-world hub zones and scripted indoor "Complex" dungeons. Optional Testing Grounds are 8 underground bunkers reached from the open world. Mainstream English guides label it "open world" but the open world only navigates between two story arcs; it's a hub-spoke wrapper around heavily linear dungeons.
-
 _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 **Localization-mechanism class:** `hybrid`
 Open-world zones use a map system (map button; markers for Testing Grounds, complexes, towers, NORA stations, vehicles). Indoor Complexes and Testing Grounds use landmark navigation only — no map, only objective markers (yellow icon), corridor signage, and Charles voice prompts. Exception: custom map markers cannot be placed in open-world zones. Patch 1.14.x added "Highlight Interactive Objects" option overlaying gold/yellow tints on collectibles.
-
 _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 **Entry node:** `chelomey_city_prologue`
@@ -76,7 +74,7 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 | vdnh_drill_mode | VDNH Drill Mode | Режим "Учения" | indoor-linear | Ch.3 |
 | sechenov_research_center_ext | Sechenov Research Center exterior | НИИ Сеченова (улица) | open-world (sub) | Ch.4 |
 | sechenov_research_center_int | Sechenov Research Center interior | НИИ Сеченова (внутри) | indoor-branching | Ch.4 |
-| lastochkin_theater_grounds | Theater grounds | Двор театра | indoor-linear | Ch.4 |
+| lastochkin_theater_grounds | Theater grounds | Двор театра; Belyash arena | indoor-linear | Ch.4 |
 | lastochkin_theater_int | Lastochkin / Plisetskaya Theater interior | Театр Ласточкина / Плисецкой | indoor-branching | Ch.4 |
 | theater_control_room | Theater Control Room | Аппаратная театра | indoor-linear | Ch.4 |
 | theater_stage | Theater Stage | Сцена театра | indoor-linear | Ch.4 |
@@ -89,7 +87,7 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 | academy_underwater | Academy of Consequences (underwater) | Академия Последствий | indoor-linear | Ch.6 |
 | academy_archive_room | Academy Archive Room | Архив (3 кинокатушки) | indoor-linear | Ch.6 |
 | chelomey_revisit | Chelomey City (revisit, lobby) | Челомей (возврат) | indoor-linear | Ch.6 |
-| sechenov_office_final | Sechenov's Office | Финальный бой | indoor-linear | Ch.6 |
+| sechenov_office_final | Sechenov's Office (Twins fight) | Финальный бой | indoor-linear | Ch.6 |
 | testing_ground_1 | Testing Ground 1 | Полигон 1 (Solnechnaya, west of Monorail) | testing-ground | Ch.3 (hatch) |
 | testing_ground_2 | Testing Ground 2 | Полигон 2 (near Boat Station sewer) | testing-ground | Ch.3 (hatch) |
 | testing_ground_6 | Testing Ground 6 | Полигон 6 | testing-ground | Ch.3 (hatch) |
@@ -100,27 +98,19 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 | testing_ground_12 | Testing Ground 12 | Полигон 12 (cave near hospital beach) | testing-ground | Ch.5 (hatch) — **MISSABLE** |
 
 _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-Zone notes, gated by `warning_tiers.md` (boss names from enemy-tier 3):
-
-- lastochkin_theater_grounds: alias Belyash arena
-- sechenov_office_final: canonical name Sechenov's Office (Twins fight)
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
-
 Note: Testing Ground numbers 3, 4, 5, 7 do not exist in the base game (confirmed cut content, 6 EN+RU sources).
 
 ---
 
 ### Edges
 
-> **PoNR warning display rule:** Warn P-3 of any upcoming permanent PoNR when they are in the "From" zone. Boss fights in the Condition and Notes columns are kept in the boss notes below the table, gated by `warning_tiers.md` (existence from enemy-tier 2, names from enemy-tier 3, mechanics from enemy-tier 5); PoNR warnings themselves are always-visible (enemy-tier: 0).
+> **PoNR warning display rule:** Warn P-3 of any upcoming permanent PoNR when they are in the "From" zone. The Notes column may reference enemy names (enemy-tier: 1) — gate those details accordingly; PoNR warnings themselves are always-visible (enemy-tier: 0).
 
 | ID | From | To | Type | Direction | Condition | PoNR | Notes |
 |---|---|---|---|---|---|---|---|
 | E01 | chelomey_city_prologue | sechenov_office_prologue | story-gate | one-way-forward | scripted | none | Linear cinematic |
 | E02 | sechenov_office_prologue | vavilov_entry_road | story-gate | one-way-forward | flight cutscene | **PERMANENT** | Phone-booth achievement lost forever if not done in Prologue; cannot return to Chelomey until Ch.6 |
-| E03 | vavilov_entry_road | vavilov_maglev_station_solnechnaya_int | story-gate | one-way-forward | clear the road (see enemy notes) | none | |
+| E03 | vavilov_entry_road | vavilov_maglev_station_solnechnaya_int | story-gate | one-way-forward | clear road robots | none | |
 | E04 | vavilov_maglev_station_solnechnaya_int | vavilov_maglev_tunnels | story-gate | one-way-forward | schematic lock + supply key | none | |
 | E05 | vavilov_maglev_tunnels | vavilov_cable_cars | story-gate | one-way-forward | restart maglev (3-dot upside-down "C" code panel) | none | See `puzzles/combination_locks.md` |
 | E06 | vavilov_cable_cars | vavilov_seed_bank | story-gate | one-way-forward | scripted drop | none | |
@@ -134,32 +124,30 @@ Note: Testing Ground numbers 3, 4, 5, 7 do not exist in the base game (confirmed
 | E14 | forester_open_world | sdc2_volan_tower | hub-spoke | bidirectional | none | none | |
 | E15 | forester_open_world | lesnaya_maglev_station | story-gate | one-way-forward | open village gate via Volan; valid train ticket | **PERMANENT** | Forester open world locked; train ticket on post-office rooftop corpse (climb via polymer) |
 | E16 | solnechnaya_open_world | testing_ground_1 | optional | bidirectional | hack Volan camera (white spiral-staircase tower) toward blue-roof bunker hatch | none | Always-available; post-game free roam also works |
-| E17 | lesnaya_maglev_station | solnechnaya_open_world | one-way | one-way-forward | train crash cutscene (see enemy notes) | **PERMANENT** | Cannot revisit Forester or Vavilov after this point |
+| E17 | lesnaya_maglev_station | solnechnaya_open_world | one-way | one-way-forward | Hedgehog ambush cutscene (train crash) | **PERMANENT** | Cannot revisit Forester or Vavilov after this point |
 | E18 | solnechnaya_open_world | kollektiv_village | hub-spoke | bidirectional | none | none | |
 | E19 | solnechnaya_open_world | boat_station_lake | hub-spoke | bidirectional | none | none | |
 | E20 | solnechnaya_open_world | arena_park | story-gate | one-way-forward | hack lake Hawk relay → ride lowered HAWK pole → zipline | none | |
-| E21 | arena_park | vdnh_atrium | story-gate | one-way-forward | see boss notes | **chapter-bound** | VDNH building interior locks after Ch.3 escape; see E26 |
+| E21 | arena_park | vdnh_atrium | story-gate | one-way-forward | boss fight completion | **chapter-bound** | VDNH building interior locks after Ch.3 escape; see E26 |
 | E22 | vdnh_atrium | vdnh_chelomey_floor | hub-spoke | one-way-forward | Darwin Test (radio + hammer + plant) + Claire assembled | none | See `puzzles/combination_locks.md` for Darwin Test |
 | E23 | vdnh_chelomey_floor | vdnh_vavilov_floor | story-gate | one-way-forward | scripted | none | |
 | E24 | vdnh_vavilov_floor | vdnh_pavlov_floor | story-gate | one-way-forward | scripted | none | |
 | E25 | vdnh_pavlov_floor | vdnh_sakhalin_floor | story-gate | one-way-forward | scripted | none | |
 | E26 | vdnh_sakhalin_floor | magnetic_absorption_zone | story-gate | one-way-forward | scripted | none | |
 | E27 | magnetic_absorption_zone | vdnh_drill_mode | story-gate | one-way-forward | scripted | none | |
-| E28 | vdnh_drill_mode | solnechnaya_open_world | story-gate | one-way-forward | escape + dream sequences (see boss notes) | **PERMANENT** (for VDNH building) | VDNH building interior permanently locked; Solnechnaya open world remains free |
+| E28 | vdnh_drill_mode | solnechnaya_open_world | story-gate | one-way-forward | escape after boss + dream sequences | **PERMANENT** (for VDNH building) | VDNH building interior permanently locked; Solnechnaya open world remains free |
 | E29 | solnechnaya_open_world | testing_ground_2 | optional | bidirectional | sewer pipe entry near Boat Station | none | |
 | E30 | solnechnaya_open_world | testing_ground_6 | optional | bidirectional | Volan camera hack | none | |
-| E31 | solnechnaya_open_world | testing_ground_9 | optional | bidirectional | light 4 sewer boilers via manhole (see enemy notes) → HAWK reactivates → camera hijack reveals Lenin-statue shack | none | |
+| E31 | solnechnaya_open_world | testing_ground_9 | optional | bidirectional | clear sprout infestation (4 sewer boilers via manhole) → HAWK reactivates → camera hijack reveals Lenin-statue shack | none | |
 | E32 | solnechnaya_open_world | testing_ground_10 | optional | bidirectional | Volan hack | none | |
 | E33 | solnechnaya_open_world | sechenov_research_center_ext | story-gate | one-way-forward | quest "Red Arrow" | none | |
 | E34 | sechenov_research_center_ext | sechenov_research_center_int | story-gate | one-way-forward | rooftop key | none | |
 | E35 | sechenov_research_center_int | lastochkin_theater_grounds | story-gate | one-way-forward | Petrov flees | none | |
-| E36 | lastochkin_theater_grounds | lastochkin_theater_int | story-gate | one-way-forward | see boss notes | **chapter-bound** | No return to Sechenov Research Center interior once theater entered |
+| E36 | lastochkin_theater_grounds | lastochkin_theater_int | story-gate | one-way-forward | defeat boss on theater grounds | **chapter-bound** | No return to Sechenov Research Center interior once theater entered |
 | E37 | lastochkin_theater_int | theater_control_room | optional | bidirectional | Light-Lock door code (see `puzzles/combination_locks.md`) | none | |
 | E38 | lastochkin_theater_int | theater_stage | story-gate | one-way-forward | scripted | none | |
-| E39 | theater_stage | solnechnaya_open_world | story-gate | one-way-forward | see boss notes | **PERMANENT** | Sechenov Research Center, Theater interior, Theater Control Room locked; TG8 becomes inaccessible |
+| E39 | theater_stage | solnechnaya_open_world | story-gate | one-way-forward | defeat Natasha (see story notes) | **PERMANENT** | Sechenov Research Center, Theater interior, Theater Control Room locked; TG8 becomes inaccessible |
 | E40 | sechenov_research_center_int | testing_ground_8 | optional | bidirectional | three Volan cameras (front-of-road / right of building / rooftop) | none | **MISSABLE** — only reachable while Sechenov Research Center is active (before E36/E39). **E35 ("Petrov flees") does NOT close TG8** — confirmed live 2026-05-12; lockout is E36 (Theater interior entry), not E35. |
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 > **Cross-system dependency** — see `dependencies.md` DEP-002: E36 (Theater interior entry) permanently locks TG8 (via E40). TG8 gold/silver/bronze chests contain Fox blade, Zvezdochka lower blade, Swede extension, Dominator Vortex Transducer, MP Revolver-Type Bolt Frame — 5 weapon mods permanently missed after E36. Window extends into Ch.5 (E35 "Petrov flees" does NOT close TG8 -- confirmed live 2026-05-12).
 | E41 | solnechnaya_open_world | testing_ground_11 | optional | bidirectional | Hawk maintenance + key disc + lockpick cabin | none | Gated by Theater completion (bridge across street) |
@@ -172,36 +160,16 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 | E48 | pavlov_surgical_lab | lighthouse_beach | story-gate | one-way-forward | quest "Everything Illuminated" | **PERMANENT** | Final act begins — complete all Ch.5 content including TG12 before proceeding |
 
 > **Cross-system dependency** — see `dependencies.md` DEP-003: E47/E48 lock TG12 (KS-23 Thermal Scope + Pashtet Polygon 12 mod permanently missed). DEP-001: E48 also ends the Pavlov Biomaterials farming window — sweep all Pavlov chests before E48. (Polymer Jelly / Neuropolymer is NOT scarce post-Pavlov -- drops from nearly all enemies throughout the game.)
-| E49 | lighthouse_beach | academy_underwater | story-gate | one-way-forward | sit on TV chair in lighthouse (see boss notes) | **PERMANENT** | |
+| E49 | lighthouse_beach | academy_underwater | story-gate | one-way-forward | defeat Dewdrop boss + sit on TV chair in lighthouse | **PERMANENT** | |
 | E50 | academy_underwater | academy_archive_room | story-gate | one-way-forward | meet Filatova | none | |
 | E51 | academy_archive_room | chelomey_revisit | story-gate | one-way-forward | three film reels collected | **point-of-divergence** | see story notes |
 | E52a | chelomey_revisit | (see story notes) | story-gate | one-way-forward | dialogue choice (see story notes) | **PERMANENT** | |
 | E52b | chelomey_revisit | sechenov_office_final | story-gate | one-way-forward | dialogue choice (see story notes) | **PERMANENT** | |
-| E53 | sechenov_office_final | (see story notes) | story-gate | one-way-forward | see boss notes | **PERMANENT** | |
+| E53 | sechenov_office_final | (see story notes) | story-gate | one-way-forward | defeat Twins (Left + Right) | **PERMANENT** | |
 | E54 | (post-credits) | solnechnaya_open_world | fast-travel | one-way-forward | patch 1.14.4.0 "Return to Facility 3826" menu option | none | Complexes locked; open world + Testing Grounds free-roamable |
 
 _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-Boss notes for the edges above, gated by `warning_tiers.md` (existence from enemy-tier 2, names from enemy-tier 3):
-
-- E21: boss fight completion
-- E28: escape after boss + dream sequences
-- E36: defeat boss on theater grounds
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: late-game_
-
-Enemy notes for the edges above (enemy types on the route):
-- E03: clear the road of robots
-- E17: the train crash cutscene is a Hedgehog ambush
-- E31: the sewer boilers clear a sprout infestation
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
-
-- E39: defeat Natasha
-- E49: defeat Dewdrop boss + sit on TV chair in lighthouse
-- E53: defeat Twins (Left + Right)
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
+Boss names in edge notes (E21, E28, E36, E38, E39) are enemy-tier: 1 — do not volunteer preemptively at enemy-tier: 0.
 
 Story notes for the edges above (story facts, spoiler story):
 
@@ -245,10 +213,13 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 | Testing Ground 12 | TG dungeon | pavlov_surgical_lab beach cave | energy barrier drops during Hospital quest | **Ch.5 only** — before E48 (Lighthouse) | Ch.5 | **missable** |
 | 72 Chirpers (Burning Ears) | collectible | every chapter | scan / pickup | per zone — clean before PoNR | per zone | **missable** in Vavilov / Forester / VDNH building / Theater / Pavlov; open-world chirpers always-available |
 | 53 Talking Deads (Necromancer) | collectible | every chapter | scan + interact | per zone — clean before PoNR | per zone | **missable** same windows as Chirpers |
+| 38 enemy scans (Scanner) | collectible | various | scan before kill | per encounter | scan all bosses | **missable** if boss dies unscanned; Twins require individual scans (Left + Right) |
 | 12 weapons crafted (Lord of War) | crafting | NORA stations | craft each once | any chapter | by Ch.6 | always-available (with materials) |
 | 24 Lootyagins (3 per TG) | chest | each TG interior | open all bronze/silver/gold chests | with each TG | along with TG | partly missable (TG8 + TG12 missable) |
 | 63 Blueprints | item | every chapter | chest pickup | per zone — clean before PoNR | per zone | **missable** (location-locked) |
 | Phone-booth prank (How Can I Help You?) | achievement | chelomey_city_prologue | interact phone booth — fountain on embankment, turn from boat toward fountain | **Prologue only** — before E02 | Prologue | **missable** |
+| Hedgie no-shot kill (Strike achievement) | boss tactic | arena_park | use Shok + statues only; do NOT fire weapons | first encounter only | Ch.3 | **missable** (enemy-tier: 1) |
+| Belyash melee-only kill (Chop Chop Chop) | boss tactic | lastochkin_theater_grounds | melee weapon only | first encounter only | Ch.4 | **missable** (enemy-tier: 1) |
 | 3 talking dead animals (Beast Friend) | collectible | open world | hen / cow / third by water near solar arrays | OW chapters (Ch.2–5) | by Ch.5 | always-available |
 | Optional code-locked door (Pavlov) | puzzle | pavlov_complex | community-sourced code (not found in environment) | Ch.5 (before E48) | Ch.5 | **missable** |
 | Train ticket pickup | nav item | forester_open_world | post-office rooftop corpse (climb via polymer at rear) | Ch.2 only | Ch.2 | story-required but easy to miss wrong ticket first |
@@ -256,23 +227,7 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 | Schematic lock (Zvezdochka blueprint) | puzzle | vdnh_atrium | blackboard solution | Ch.3 | Ch.3 | **missable** |
 
 _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-The enemy-scan row names bosses and is listed separately here (boss names from enemy-tier 3, `warning_tiers.md`).
-
-| Content | Type | Parent Zone | Unlock Condition | Access Window | Rec. Chapter | Failure Mode |
-|---|---|---|---|---|---|---|
-| 38 enemy scans (Scanner) | collectible | various | scan before kill | per encounter | scan all bosses | **missable** if boss dies unscanned; Twins require individual scans (Left + Right) |
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
-
-Boss kill-tactic rows are listed separately here: boss names from enemy-tier 3, tactics from enemy-tier 5 (`warning_tiers.md`).
-
-| Content | Type | Parent Zone | Unlock Condition | Access Window | Rec. Chapter | Failure Mode |
-|---|---|---|---|---|---|---|
-| Hedgie no-shot kill (Strike achievement) | boss tactic | arena_park | use Shok + statues only; do NOT fire weapons | first encounter only | Ch.3 | **missable** (enemy-tier: 5) |
-| Belyash melee-only kill (Chop Chop Chop) | boss tactic | lastochkin_theater_grounds | melee weapon only | first encounter only | Ch.4 | **missable** (enemy-tier: 5) |
-
-_source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 5 · puzzle-tier: 0 · category: mainline · spoiler: story_
+Items marked enemy-tier: 1 in the Failure Mode column should not be volunteered preemptively at enemy-tier: 0.
 
 ---
 
@@ -284,78 +239,59 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 
 ### NORA Booth Locations
 
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: per row · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-| Zone-id | Location description | Sequential gate | Confidence | Notes | tier |
-|---|---|---|---|---|---|
-| chelomey_city_prologue | None | — | [C:3] | Cutscene-heavy prologue | none |
-| sechenov_office_prologue | None | — | — | Cutscene-only zone | none |
-| vavilov_entry_road | None | — | — | Open-air linear corridor | none |
-| vavilov_maglev_station_solnechnaya_int | Second safe room past the polymer swim tunnel — red booth interior | Gate 6 (post-swim) | [C:5] | **First named NORA in the game** — unlocks Electro pistol blueprint | none |
-| vavilov_maglev_tunnels | None reliably documented | — | [H — verify in-game] | | none |
-| vavilov_cable_cars | Locked station safe room after the yellow-paint climb sequence | Gate 5 | [C:3] | Holds Fox blueprint | none |
-| vavilov_seed_bank | (1) Lower-atrium safe room with EMP Generator blueprint; (2) upper catwalk safe room | Gates 2, 3 | [C:3] | Two NORAs in this zone | none |
-| vavilov_hot_workshop | Entrance safe room ("red section") — Dynamo blueprint chest | Gate 2 | [C:3] | | none |
-| vavilov_algae_workshop | Hallway safe room past the shattered observation window | Gate 3 | [C:2] | | none |
-| vavilov_pesticide_workshop | Post-rail-puzzle safe room | Gate 4 | [C:2] | | none |
-| vavilov_cold_workshop | Cold-section safe room — Adrenaline Canister blueprint | Gate 3 | [C:2] | | none |
-| vavilov_birch_distribution_hall | Distribution-Hall NORA — between canister return runs | Gate 1–5 (hub) | [C:3] | Major hub NORA | none |
-| forester_open_world | Multiple red-roof mushroom safe-room huts along main road — visible from a distance | Distributed | [C:3] | | none |
-| granny_zina_hut | Inside the hut, beside Granny's seat/table area | Post-cutscene persistent | [C:4] [translated from: Russian] | **CONFIRMED** (sportskeeda, gamerjournalist, walkthroughs.games, itemlevel.net) | none |
-| sdc2_volan_tower | None inside tower | — | [C:2] | Use nearby roadside hut | none |
-| lesnaya_maglev_station | Station-platform safe room | Gate 5 | [C:2] | | none |
-| testing_ground_1 | Mid-run safe room near the gold-reward chest | Between puzzles | [C:3] | | none |
-| solnechnaya_open_world | Multiple roadside mushroom huts + landmark safe rooms | Distributed | [C:3] | | none |
-| kollektiv_village | Village outskirts safe-room hut | — | [C:2] | | none |
-| boat_station_lake | Dock safe room near the HAWK Relay | — | [C:2] | | none |
-| arena_park | Outer save room before the transition gate | Pre-gate | [C:2] | | none |
-| vdnh_atrium | Reception-area save room | Gate 2 | [C:3] | | none |
-| vdnh_chelomey_floor | Floor-internal save room | Per floor | [C:2] | | none |
-| vdnh_vavilov_floor | Floor-internal save room | Per floor | [C:2] | | none |
-| vdnh_pavlov_floor | Save room before the lower exhibit section | Pre-lower-exhibit | [C:3] | | none |
-| vdnh_sakhalin_floor | Floor-internal save room | Per floor | [C:2] | | none |
-| magnetic_absorption_zone | Save point between puzzle rooms — chest + floor switch present | Mid-zone | [C:2] | | none |
-| vdnh_drill_mode | Save room after the snake-game sequence | Mid-zone | [C:2] | | none |
-| testing_ground_2 | Mid-run safe room between magnetic puzzle rooms | Mid-zone | [C:2] | | none |
-| testing_ground_6 | Save room near the silver-reward chest | Mid-zone | [C:3] | | none |
-| testing_ground_8 | Multiple internal save rooms (distributed throughout) | Distributed | [C:3] | | none |
-| testing_ground_9 | Save room near the silver-reward chest | Mid-zone | [C:2] | | none |
-| testing_ground_10 | Pre-combat-room breakroom | Mid-zone | [C:2] | | none |
-| testing_ground_11 | Save room after the bronze-reward chest | Mid-zone | [C:2] | | none |
-| testing_ground_12 | Entry-cave NORA + multiple internal save rooms | Distributed | [C:3] | | none |
-| sechenov_research_center_ext | None on roof | — | [C:2] | | none |
-| sechenov_research_center_int | Entry foyer save room | Gate 1 | [C:2] | | none |
-| lastochkin_theater_grounds | Walkway save-room/vending machine before the grounds gate | Pre-gate | [C:3] | | none |
-| lastochkin_theater_int | Multiple — basement, post-elevator, bar break room | Distributed | [C:3] | | none |
-| theater_control_room | None inside | — | [C:2] | Nearest NORA is the bar break room in lastochkin_theater_int | none |
-| theater_stage | Save room immediately before the stage's final chamber | Pre-final-gate | [C:3] | | none |
-| pavlov_bridge | Bridge-end safe room | End | [C:2] | | none |
-| pavlov_sanatorium | Foyer save room | Early | [C:2] | | none |
-| pavlov_hospital | Multiple ward save rooms | Per floor | [C:2] | | none |
-| pavlov_morgue | Save room before the second-floor combination puzzle | Mid-zone | [C:2] | | none |
-| pavlov_surgical_lab | Pre-cutscene save room | Gate 3 | [C:2] | | none |
-| lighthouse_beach | (1) Cliff-bunker save room; (2) lighthouse-approach save room | Pre-lighthouse | [C:2] | | none |
-| academy_underwater | Save room post-elevator, near the chair by the glass wall | Mid-zone | [C:2] | | none |
-| academy_archive_room | Save room near the exit | End | [C:2] | | none |
-| chelomey_revisit | Save room on the approach to the final arena | Pre-final | [C:3] | | story |
-| sechenov_office_final | None | — | — | Cutscene/boss only | story |
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: per row · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
-
-Row notes:
-
-- academy_archive_room: the save room is before the ending-choice sequence. _spoiler: story — gated until story opt-in_
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: per row · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: story_
-
-- arena_park: _enemy-tier: 3 note: gate leads to HOG-7 boss arena_
-- vdnh_pavlov_floor: _enemy-tier: 3 note: lower section contains Plyusch boss arena_
-- lastochkin_theater_grounds: _enemy-tier: 3 note: gate leads to Belyash boss_
-- theater_stage: _enemy-tier: 3 note: final chamber contains Natasha boss_
-- lighthouse_beach: the cliff-bunker save room is before the large-creature encounter. _enemy-tier: 3 note: encounter is Dewdrop boss_
-- chelomey_revisit: _enemy-tier: 3 note: arena contains Twins boss_
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: per row · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
+| Zone-id | Location description | Sequential gate | Confidence | Notes |
+|---|---|---|---|---|
+| chelomey_city_prologue | None | — | [C:3] | Cutscene-heavy prologue |
+| sechenov_office_prologue | None | — | — | Cutscene-only zone |
+| vavilov_entry_road | None | — | — | Open-air linear corridor |
+| vavilov_maglev_station_solnechnaya_int | Second safe room past the polymer swim tunnel — red booth interior | Gate 6 (post-swim) | [C:5] | **First named NORA in the game** — unlocks Electro pistol blueprint |
+| vavilov_maglev_tunnels | None reliably documented | — | [H — verify in-game] | |
+| vavilov_cable_cars | Locked station safe room after the yellow-paint climb sequence | Gate 5 | [C:3] | Holds Fox blueprint |
+| vavilov_seed_bank | (1) Lower-atrium safe room with EMP Generator blueprint; (2) upper catwalk safe room | Gates 2, 3 | [C:3] | Two NORAs in this zone |
+| vavilov_hot_workshop | Entrance safe room ("red section") — Dynamo blueprint chest | Gate 2 | [C:3] | |
+| vavilov_algae_workshop | Hallway safe room past the shattered observation window | Gate 3 | [C:2] | |
+| vavilov_pesticide_workshop | Post-rail-puzzle safe room | Gate 4 | [C:2] | |
+| vavilov_cold_workshop | Cold-section safe room — Adrenaline Canister blueprint | Gate 3 | [C:2] | |
+| vavilov_birch_distribution_hall | Distribution-Hall NORA — between canister return runs | Gate 1–5 (hub) | [C:3] | Major hub NORA |
+| forester_open_world | Multiple red-roof mushroom safe-room huts along main road — visible from a distance | Distributed | [C:3] | |
+| granny_zina_hut | Inside the hut, beside Granny's seat/table area | Post-cutscene persistent | [C:4] [translated from: Russian] | **CONFIRMED** (sportskeeda, gamerjournalist, walkthroughs.games, itemlevel.net) |
+| sdc2_volan_tower | None inside tower | — | [C:2] | Use nearby roadside hut |
+| lesnaya_maglev_station | Station-platform safe room | Gate 5 | [C:2] | |
+| testing_ground_1 | Mid-run safe room near the gold-reward chest | Between puzzles | [C:3] | |
+| solnechnaya_open_world | Multiple roadside mushroom huts + landmark safe rooms | Distributed | [C:3] | |
+| kollektiv_village | Village outskirts safe-room hut | — | [C:2] | |
+| boat_station_lake | Dock safe room near the HAWK Relay | — | [C:2] | |
+| arena_park | Outer save room before the transition gate | Pre-gate | [C:2] | _enemy-tier: 2 note: gate leads to HOG-7 boss arena_ |
+| vdnh_atrium | Reception-area save room | Gate 2 | [C:3] | |
+| vdnh_chelomey_floor | Floor-internal save room | Per floor | [C:2] | |
+| vdnh_vavilov_floor | Floor-internal save room | Per floor | [C:2] | |
+| vdnh_pavlov_floor | Save room before the lower exhibit section | Pre-lower-exhibit | [C:3] | _enemy-tier: 2 note: lower section contains Plyusch boss arena_ |
+| vdnh_sakhalin_floor | Floor-internal save room | Per floor | [C:2] | |
+| magnetic_absorption_zone | Save point between puzzle rooms — chest + floor switch present | Mid-zone | [C:2] | |
+| vdnh_drill_mode | Save room after the snake-game sequence | Mid-zone | [C:2] | |
+| testing_ground_2 | Mid-run safe room between magnetic puzzle rooms | Mid-zone | [C:2] | |
+| testing_ground_6 | Save room near the silver-reward chest | Mid-zone | [C:3] | |
+| testing_ground_8 | Multiple internal save rooms (distributed throughout) | Distributed | [C:3] | |
+| testing_ground_9 | Save room near the silver-reward chest | Mid-zone | [C:2] | |
+| testing_ground_10 | Pre-combat-room breakroom | Mid-zone | [C:2] | |
+| testing_ground_11 | Save room after the bronze-reward chest | Mid-zone | [C:2] | |
+| testing_ground_12 | Entry-cave NORA + multiple internal save rooms | Distributed | [C:3] | |
+| sechenov_research_center_ext | None on roof | — | [C:2] | |
+| sechenov_research_center_int | Entry foyer save room | Gate 1 | [C:2] | |
+| lastochkin_theater_grounds | Walkway save-room/vending machine before the grounds gate | Pre-gate | [C:3] | _enemy-tier: 2 note: gate leads to Belyash boss_ |
+| lastochkin_theater_int | Multiple — basement, post-elevator, bar break room | Distributed | [C:3] | |
+| theater_control_room | None inside | — | [C:2] | Nearest NORA is the bar break room in lastochkin_theater_int |
+| theater_stage | Save room immediately before the stage's final chamber | Pre-final-gate | [C:3] | _enemy-tier: 2 note: final chamber contains Natasha boss_ |
+| pavlov_bridge | Bridge-end safe room | End | [C:2] | |
+| pavlov_sanatorium | Foyer save room | Early | [C:2] | |
+| pavlov_hospital | Multiple ward save rooms | Per floor | [C:2] | |
+| pavlov_morgue | Save room before the second-floor combination puzzle | Mid-zone | [C:2] | |
+| pavlov_surgical_lab | Pre-cutscene save room | Gate 3 | [C:2] | |
+| lighthouse_beach | (1) Cliff-bunker save room before the large-creature encounter; (2) lighthouse-approach save room | Pre-encounter + pre-lighthouse | [C:2] | _enemy-tier: 2 note: encounter is Dewdrop boss_ |
+| academy_underwater | Save room post-elevator, near the chair by the glass wall | Mid-zone | [C:2] | |
+| academy_archive_room | Save room before the ending-choice sequence | End | [C:2] | _spoiler: story — gated until story opt-in_ |
+| chelomey_revisit | Save room on the approach to the final arena | Pre-final | [C:3] | _enemy-tier: 2 note: arena contains Twins boss_ |
+| sechenov_office_final | None | — | — | Cutscene/boss only |
 
 ### Fast-Travel Network
 
@@ -419,7 +355,6 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 | Blood on Crystal | 2026-04-16 | boc_orb_lab, boc_wave_platform, boc_submarine, boc_crystal_arrival, boc_crystal_archive, boc_crystal_recreation, boc_crystal_residential_1, boc_crystal_residential_2, boc_crystal_factory, boc_crystal_indoor_beach, boc_crystal_core (11 zones; final DLC) | **doctor ingested 2026-06-05 -- see §DLC -- Blood on Crystal** |
 
 Note: Ch.3 contains narrative "Limbo dream sequences" — these are base-game content, NOT the Trapped in Limbo DLC. Easy to confuse.
-
 _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:Annihilation Instinct_
 
 ---
@@ -427,7 +362,6 @@ _source: Compass/Deep Research 2026-05-08 · capture: web_fetch · confidence: h
 ## Current Patch
 
 **1.16.3.0** (post-Apr 2026) — final base-game polish pass for "Blood on Crystal" DLC compatibility. Adds ray tracing (PC), accessibility options, post-game "Return to Facility 3826" free-roam mode (1.14.4.0), NG+ with colored-aura enemy modifiers (1.8.0.0). Pre-1.6 guides are unreliable for "Bug in the System" workarounds (now patched) and NG+ enemy behavior (didn't exist pre-1.8). See `../reference.md` §NG+ for aura-modifier table.
-
 _source: dsogaming, mp1st, Steam patch notes, exputer, updatecrazy · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ---
@@ -462,8 +396,6 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 
 > Note on naming: in Russian, NORA = Элеонора (Eleanor). English releases retained "NORA" but some assets use "Eleanor." The DLC also canonizes the base-game "good" ending (refused Khraz / loyal to Sechenov). [translated from: Russian; spoiler: story · enemy-tier: 3]
 
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:annihilation-instinct_
-
 ### DLC Nodes
 
 | Zone ID | Canonical Name | Aliases | Type |
@@ -478,13 +410,9 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 | `dlc_aoi_mendeleev_hangar` | Mendeleev Complex Hangar | aircraft hangar; ангар | indoor-linear (chests, Strekoza terminus, BEA-D loading bell) |
 | `dlc_aoi_mendeleev_complex` | Mendeleev Complex (interior) | underground complex; комплекс Менделеев | indoor-branching (multi-floor labs, circular corridor, statue arena) |
 | `dlc_aoi_radiochemical_lab` | Radiochemical Laboratory | radio-chemical labs; Радиохимическая лаборатория | indoor-linear (paired sub-labs with BEA-D containment puzzle) |
-| `dlc_aoi_noras_cradle` | NORA's Cradle / NORA's Brain | "Eleanor's Heart" puzzle room; колыбель Элеоноры | indoor-linear (final puzzle; see boss note below) |
+| `dlc_aoi_noras_cradle` | NORA's Cradle / NORA's Brain | "Eleanor's Heart" puzzle room; колыбель Элеоноры | indoor-linear (final puzzle + colossus arena) |
 
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:annihilation-instinct_
-
-Boss note: `dlc_aoi_noras_cradle` also holds the BEA-D Colossus arena.
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 1 · category: mainline · spoiler: dlc:annihilation-instinct_
 
 ### DLC Missions (Chapter ↔ Zone Mapping)
 
@@ -492,18 +420,11 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 |---|---|---|---|
 | Meddlesome Lady (intro) | Назойливая леди | escape hotel; rejoin glove; receive Klusha | `dlc_aoi_intro_cinematic` → `dlc_aoi_lyogkaya_hotel` |
 | Surface Approach | Поверхностный метод | "Magnetokhod BUS-A"; "Scarlet Flower"; "Life is Like a Box of Chocolates" | `dlc_aoi_flooded_village` → `dlc_aoi_freedom_park` → `dlc_aoi_greenhouse_sector` → `dlc_aoi_lebedev_lab` → `dlc_aoi_mendeleev_memorial` |
-| It's Complicated | Комплексный подход | "Divide Et Impera!"; collect 5 underground BEA-Ds | `dlc_aoi_mendeleev_hangar` → `dlc_aoi_mendeleev_complex` → `dlc_aoi_radiochemical_lab` → statue arena (see boss notes) |
-| Desperate Measures / Eleanor's Heart | Отчаянные меры / Сердце Элеоноры | recombination puzzle; ending (see boss notes) | `dlc_aoi_lebedev_lab` (return) → `dlc_aoi_mendeleev_memorial` → `dlc_aoi_noras_cradle` |
+| It's Complicated | Комплексный подход | "Divide Et Impera!"; collect 5 underground BEA-Ds | `dlc_aoi_mendeleev_hangar` → `dlc_aoi_mendeleev_complex` → `dlc_aoi_radiochemical_lab` → BEA-D Colossus (statue arena) |
+| Desperate Measures / Eleanor's Heart | Отчаянные меры / Сердце Элеоноры | recombination puzzle; second BEA-D Colossus; ending | `dlc_aoi_lebedev_lab` (return) → `dlc_aoi_mendeleev_memorial` → `dlc_aoi_noras_cradle` |
 
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:annihilation-instinct_
 Sub-quest names that reveal story beats carry enemy-tier: 3 — gate accordingly.
-
-Boss notes for the missions above, gated by `warning_tiers.md` (boss names from enemy-tier 3):
-
-- It's Complicated: BEA-D Colossus (statue arena)
-- Desperate Measures / Eleanor's Heart: second BEA-D Colossus
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
 
 ### DLC Edges
 
@@ -512,36 +433,19 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 | DLC-E00 | MAIN MENU → New Game | `dlc_aoi_intro_cinematic` | menu | one-way | Select "Annihilation Instinct: Play" + difficulty | n/a | **DLC ENTRY POINT** — no base-game save needed; DLC ignores base-game progress [Confirmed: 4 sources, 2 languages] |
 | DLC-E01 | `dlc_aoi_intro_cinematic` | `dlc_aoi_lyogkaya_hotel` | scripted | one-way | watch cutscene | yes (cinematic) | Eleanor turns off storm; bridges become controllable |
 | DLC-E02 | `dlc_aoi_lyogkaya_hotel` | `dlc_aoi_flooded_village` | scripted | one-way | acquire Klusha from impaled robot at dome #34; exit through wall hole | **PERMANENT** | Hotel cannot be re-entered |
-| DLC-E03 | `dlc_aoi_flooded_village` | `dlc_aoi_freedom_park` | linear | one-way | follow swamp route (see enemy notes) | no | talking corpses |
-| DLC-E04 | `dlc_aoi_freedom_park` | `dlc_aoi_greenhouse_sector` | linear | one-way | see enemy notes | no | First chirper-rich zone |
-| DLC-E05 | `dlc_aoi_greenhouse_sector` | `dlc_aoi_lebedev_lab` | scripted | bidirectional (after Strekoza acquired) | Lebedev opens elevator (see enemy notes) | no | Lebedev grants Secateur, Techno-Stasis, glove repair; first NORA station of DLC |
+| DLC-E03 | `dlc_aoi_flooded_village` | `dlc_aoi_freedom_park` | linear | one-way | follow swamp route; survive M4D-5 mannequin waves | no | Goose first appears here; talking corpses |
+| DLC-E04 | `dlc_aoi_freedom_park` | `dlc_aoi_greenhouse_sector` | linear | one-way | clear park dolls | no | First chirper-rich zone |
+| DLC-E05 | `dlc_aoi_greenhouse_sector` | `dlc_aoi_lebedev_lab` | scripted | bidirectional (after Strekoza acquired) | clear arena; Lebedev opens elevator | no | Lebedev grants Secateur, Techno-Stasis, glove repair; first NORA station of DLC |
 | DLC-E06 | `dlc_aoi_lebedev_lab` | `dlc_aoi_mendeleev_memorial` | scripted | bidirectional | take Strekoza | no | First Strekoza ride triggers "Lord of the Flies" achievement |
 | DLC-E07 | `dlc_aoi_mendeleev_memorial` | `dlc_aoi_lebedev_lab` | fast-travel | bidirectional | Strekoza platform | no | DLC's only fast-travel pair; functions like base-game gondola |
-| DLC-E08 | `dlc_aoi_mendeleev_memorial` | `dlc_aoi_mendeleev_hangar` | fast-travel/elevator | bidirectional | Strekoza platform + surface quest gate (see enemy notes) | no | Memorial platform also serves as hangar elevator |
-| DLC-E09 | `dlc_aoi_mendeleev_hangar` | `dlc_aoi_mendeleev_complex` | linear | one-way (returns possible until story gate) | surface quest gate (see enemy notes) | partial | |
-| DLC-E10 | `dlc_aoi_mendeleev_complex` | `dlc_aoi_radiochemical_lab` | linear | bidirectional within complex | follow markers; circular corridor | no | Paired-lab containment puzzle (see enemy notes) |
-| DLC-E11 | `dlc_aoi_mendeleev_complex` | `dlc_aoi_mendeleev_complex` (statue arena) | scripted | one-way per visit | activate statue | no | |
-| DLC-E12 | `dlc_aoi_lebedev_lab` (return; see enemy notes) | `dlc_aoi_noras_cradle` | scripted | one-way | call Sechenov from phone booth; return to memorial; descend elevator | **PERMANENT — final PoNR** | Recombination puzzle; ending cinematic; "Return to Utopia" achievement |
+| DLC-E08 | `dlc_aoi_mendeleev_memorial` | `dlc_aoi_mendeleev_hangar` | fast-travel/elevator | bidirectional | Strekoza platform + all 3 surface BEA-Ds fed to loading bell | no | Memorial platform also serves as hangar elevator |
+| DLC-E09 | `dlc_aoi_mendeleev_hangar` | `dlc_aoi_mendeleev_complex` | linear | one-way (returns possible until story gate) | all 3 surface BEA-Ds delivered | partial | |
+| DLC-E10 | `dlc_aoi_mendeleev_complex` | `dlc_aoi_radiochemical_lab` | linear | bidirectional within complex | follow markers; circular corridor | no | Paired-lab BEA-D containment puzzle |
+| DLC-E11 | `dlc_aoi_mendeleev_complex` | `dlc_aoi_mendeleev_complex` (statue arena) | scripted | one-way per visit | activate statue | no | Enemy-tier: 1 — gate boss identity at tier 0 |
+| DLC-E12 | `dlc_aoi_lebedev_lab` (return, after BEA-D #7) | `dlc_aoi_noras_cradle` | scripted | one-way | call Sechenov from phone booth; return to memorial; descend elevator | **PERMANENT — final PoNR** | Recombination puzzle; second boss encounter; ending cinematic; "Return to Utopia" achievement |
 
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 0 (PoNR facts and entry point) · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
-
-Enemy notes for the edges above (enemy-tier 1, `warning_tiers.md`):
-
-- DLC-E03: survive M4D-5 mannequin waves on the swamp route; the Goose first appears here
-- DLC-E04: clear the park dolls
-- DLC-E05: clear the arena before Lebedev opens the elevator
-- DLC-E08, DLC-E09: the surface quest gate is all 3 surface BEA-Ds fed to the loading bell
-- DLC-E10: the paired-lab containment puzzle uses BEA-Ds
-- DLC-E12: the return comes after BEA-D #7
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
-
-Boss notes for the edges above, gated by `warning_tiers.md` (existence from enemy-tier 2, names from enemy-tier 3):
-
-- DLC-E11: boss identity (statue arena); names from enemy-tier 3
-- DLC-E12: second boss encounter
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
+Boss identity in DLC-E11/E12: enemy-tier: 1 — do not name preemptively at enemy-tier: 0.
 
 ### DLC Support Topology (NORA Stations)
 
@@ -551,7 +455,7 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 |---|---|---|
 | `dlc_aoi_lyogkaya_hotel` | Pre-glove room — "Eleanor mannequin without functions" | Dialogue only; non-functional until glove reattached |
 | `dlc_aoi_lebedev_lab` | Lebedev's lab (after glove restored) | Full save + upgrade + craft — **first functional NORA of DLC** |
-| `dlc_aoi_mendeleev_complex` (entrance) | Corridor after expanded-storage blueprint | Save + upgrade |
+| `dlc_aoi_mendeleev_complex` (entrance) | Corridor after expanded-storage blueprint (post BEA-D #2) | Save + upgrade |
 | `dlc_aoi_mendeleev_complex` (mid) | Side-room near statue arena entrance | Save + upgrade |
 | `dlc_aoi_radiochemical_lab` | Right-hand branch before paired sub-labs | Save + upgrade |
 | `dlc_aoi_mendeleev_complex` (post-statue) | After circular corridor near restroom hallway | Save + upgrade |
@@ -560,23 +464,15 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
 [Single-source-cluster — notesread.com + Steam Community guide; count ~6–7, approximate — verify on first run]
 
-Mendeleev Complex entrance station: reached after BEA-D #2.
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
-
 ### DLC Fast-Travel (Strekoza)
 
 | Node | Zone-id | Unlock condition | Notes |
 |---|---|---|---|
 | Strekoza (Freedom Park side) | `dlc_aoi_lebedev_lab` | Complete Greenhouse Sector arena; Lebedev grants access | Permanent unlock once granted |
 | Strekoza (Memorial side) | `dlc_aoi_mendeleev_memorial` | Same as above | Bidirectional with Lebedev Lab |
-| Strekoza (Hangar elevator) | `dlc_aoi_mendeleev_hangar` | Surface quest gate (see note below) | Memorial platform doubles as hangar elevator |
+| Strekoza (Hangar elevator) | `dlc_aoi_mendeleev_hangar` | Feed all 3 surface BEA-Ds to loading bell | Memorial platform doubles as hangar elevator |
 
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
-
-Hangar elevator gate: feed all 3 surface BEA-Ds to the loading bell.
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
 
 ### DLC Optional Content Registry
 
@@ -594,18 +490,12 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 | Strekoza first ride | achievement trigger | `dlc_aoi_lebedev_lab` → `dlc_aoi_mendeleev_memorial` | story-mandatory | One-time | — | Story-guaranteed; "Lord of the Flies" achievement |
 | Talking corpses | lore | Swamp + Lyogkaya + Mendeleev Complex | scanner/interact | Until PoNR | Gather as you go | None |
 | Talking Goose | recurring NPC | Swamp + Mendeleev Complex | proximity | Open | — | Flavor only |
+| BEA-D Colossus 1st encounter | boss (enemy-tier: 1) | `dlc_aoi_mendeleev_complex` (statue arena) | activate statue | Mandatory | It's Complicated | Story-guaranteed |
 
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
 [Confirmed: 4+ sources for collectible counts: PSNProfiles, Steam Community Guide, notesread.com, walkthroughs.games]
 Klusha Handle location: [Single source for swamp vs. park disambiguation — Steam Community 100% guide. Park location in multiple EN video walkthroughs. Verify first run.]
-
-Individual collectible/achievement rows are enemy-tier: 0; the boss row, listed separately below, carries enemy-tier: 3 (names, `warning_tiers.md`) — gate accordingly.
-
-| Content | Type | Parent zone(s) | Unlock condition | Access window | Rec. | Failure mode |
-|---|---|---|---|---|---|---|
-| BEA-D Colossus 1st encounter | boss (enemy-tier: 3) | `dlc_aoi_mendeleev_complex` (statue arena) | activate statue | Mandatory | It's Complicated | Story-guaranteed |
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation-instinct_
+Individual collectible/achievement rows are enemy-tier: 0; boss row carries enemy-tier: 1 — gate accordingly.
 
 ### DLC Locks-and-Keys
 
@@ -613,20 +503,13 @@ _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confiden
 |---|---|---|---|---|
 | Hotel bridge platforms | Electrical-panel circuit breaker (in-zone elevator shaft) | `dlc_aoi_lyogkaya_hotel` | Yes | Soft puzzle; not item-keyed |
 | Hotel exit hole | Klusha melee weapon (dome #34 impaled robot) | `dlc_aoi_lyogkaya_hotel` | Yes | Wall broken by scripted event after pickup |
+| Surface BEA-D loading bells (3) | 3 surface BEA-Ds | `dlc_aoi_flooded_village` + `dlc_aoi_freedom_park` | Yes | Quest gate; items spawned by scripted events |
+| Mendeleev Hangar elevator (down) | All 3 surface BEA-Ds delivered + Lebedev cutscene | `dlc_aoi_freedom_park` / `dlc_aoi_mendeleev_memorial` | Yes | Story NPC gate |
 | Hangar/Complex laser-beam locks | In-zone mirror splitters | Within zone | Yes | Reuses base-game laser-beam puzzle; picture-hint pane is **decorative/broken** — solve by manipulating splitters directly. Solution → `../puzzles/combination_locks.md` |
+| Eleanor's Heart final puzzle | 8 BEA-Ds + recombination diagram (in-zone) | `dlc_aoi_mendeleev_complex` | Yes | Two-diagram puzzle: color-arrangement + spatial arrangement. Solution → `../puzzles/combination_locks.md` |
 | Strekoza (DLC fast-travel) | Unlocked permanently after Lebedev mission | `dlc_aoi_lebedev_lab` | Yes | DLC's only fast-travel key |
 
 _source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: dlc:annihilation-instinct_
-
-The locks keyed by BEA-Ds are listed separately (enemy types named in a place from enemy-tier 1, `warning_tiers.md`):
-
-| Lock location | "Key" | Source zone | Visible before key? | Notes |
-|---|---|---|---|---|
-| Surface BEA-D loading bells (3) | 3 surface BEA-Ds | `dlc_aoi_flooded_village` + `dlc_aoi_freedom_park` | Yes | Quest gate; items spawned by scripted events |
-| Mendeleev Hangar elevator (down) | All 3 surface BEA-Ds delivered + Lebedev cutscene | `dlc_aoi_freedom_park` / `dlc_aoi_mendeleev_memorial` | Yes | Story NPC gate |
-| Eleanor's Heart final puzzle | 8 BEA-Ds + recombination diagram (in-zone) | `dlc_aoi_mendeleev_complex` | Yes | Two-diagram puzzle: color-arrangement + spatial arrangement. Solution → `../puzzles/combination_locks.md` |
-
-_source: Compass/Deep Research 2026-05-09 (P3) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:annihilation-instinct_
 
 ---
 
@@ -715,13 +598,7 @@ _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · e
 | `neptune_open_water` | Open underwater lake-bottom section | open-world (underwater) |
 | `neptune_block_b` | Block "B" / assembly shop & repair cabinets | indoor-branching |
 | `neptune_city_of_dolphins` | City of Dolphins | indoor-linear |
-| `neptune_final_arena` | Final area (Thalassophobia; see boss note below) | cutscene/arena |
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-Boss note: `neptune_final_arena` is the final boss arena.
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
+| `neptune_final_arena` | Final boss arena (Thalassophobia) | cutscene/arena |
 
 ### DLC Edges
 
@@ -729,30 +606,12 @@ _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · e
 |---|---|---|---|---|---|---|---|
 | EutS-E0 | Main Menu | `neptune_sechenov_complex` | **DLC ENTRY POINT** | one-way | Own DLC / Atomic Pass | No | |
 | EutS-E1 | `neptune_sechenov_complex` | `neptune_chelomey_ruins` | story | one-way | Pick lock, descend | No | |
-| EutS-E2 | `neptune_chelomey_ruins` | `neptune_lakeshore` | story | one-way | see boss notes | No | |
+| EutS-E2 | `neptune_chelomey_ruins` | `neptune_lakeshore` | story | one-way | Robogirl boss | No | Enemy-tier: 1 |
 | EutS-E3 | `neptune_lakeshore` | `neptune_babazina_hut` | story | one-way | Get Kuzmich shotgun | No | |
 | EutS-E4 | `neptune_babazina_hut` | `neptune_entry_hub` | elevator | one-way | Baba Zina drop-off | Yes | Enter Neptune Complex |
 | EutS-E5 | `neptune_entry_hub` -> ... | Sequential interior zones | story | mostly one-way | Quest progression | varies | Mostly linear |
-| EutS-E6 | `neptune_sub_bay` | `neptune_open_water` | airlock dive | one-way | Diving hatch | Yes | see enemy note |
-| EutS-E7 | `neptune_city_of_dolphins` | `neptune_final_arena` | story | one-way | Reach gates | **Yes** | sub escape (see boss notes) |
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-Enemy note for the edges above (enemy-tier 1, `warning_tiers.md`):
-
-- EutS-E6: underwater stealth section; you cannot fight there
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-Boss notes for the edges above, gated by `warning_tiers.md` (existence from enemy-tier 2, names from enemy-tier 3):
-
-- EutS-E7: final boss
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-- EutS-E2: Robogirl boss
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
+| EutS-E6 | `neptune_sub_bay` | `neptune_open_water` | airlock dive | one-way | Diving hatch | Yes | Underwater stealth -- cannot fight |
+| EutS-E7 | `neptune_city_of_dolphins` | `neptune_final_arena` | story | one-way | Reach gates | **Yes** | Final boss (enemy-tier: 1); sub escape |
 
 ### DLC Support Topology
 
@@ -812,24 +671,12 @@ _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · e
 |---|---|---|---|---|---|---|---|
 | BoC-E0 | Main Menu | `boc_orb_lab` | **DLC ENTRY POINT** | one-way | Own DLC / Atomic Pass | No | NORA fitted here |
 | BoC-E1 | `boc_orb_lab` | `boc_wave_platform` | story | one-way | Plan to infiltrate Wave | No | |
-| BoC-E2 | `boc_wave_platform` | `boc_submarine` | story | one-way | bridge (see boss notes) | Yes | |
-| BoC-E3 | `boc_submarine` | `boc_crystal_arrival` | story | one-way | exit generator room (see boss notes) | Yes | |
+| BoC-E2 | `boc_wave_platform` | `boc_submarine` | story | one-way | RACCOON boss / bridge | Yes | Enemy-tier: 1 |
+| BoC-E3 | `boc_submarine` | `boc_crystal_arrival` | story | one-way | ENOT miniboss; exit generator room | Yes | |
 | BoC-E4 | `boc_crystal_*` | Sequential Crystal zones | story | mostly one-way | Quest progression | varies | CHANCE modules introduced |
-| BoC-E5 | `boc_crystal_core` | (see boss notes) | story | one-way | Crystal Core fall (see boss notes) | **Yes** | endings follow |
+| BoC-E5 | `boc_crystal_core` | Final boss | story | one-way | Second Twin -> Crystal Core fall | **Yes** | Enemy-tier: 1; endings follow |
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:blood-on-crystal_
-
-Boss notes for the edges above, gated by `warning_tiers.md` (existence from enemy-tier 2, names from enemy-tier 3):
-
-- BoC-E5: To = Final boss
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:blood-on-crystal_
-
-- BoC-E2: RACCOON boss / bridge
-- BoC-E3: ENOT miniboss
-- BoC-E5: Second Twin -> Crystal Core fall
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:blood-on-crystal_
+Enemy identities at BoC-E2, BoC-E5: enemy-tier: 1 -- gate accordingly.
 
 ### DLC Support Topology
 
@@ -838,8 +685,6 @@ _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · e
 ### DLC Weapons and Mechanics
 
 CHANCE modules (Polymer Glove) for mid-combat ability swapping. Returning DLC weapons with max-upgrade paths: Klusha, Secator, Kuzmich, Thunderclap. New enemies: **Polymorphs** (fire/ice-switching crystal humans) -- CHANCE modules counter them.
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:blood-on-crystal_
 
 ### DLC Optional Content Registry
 

@@ -1,7 +1,7 @@
 # Enchantment Under the Sea -- DLC Zone Gate List (DLC #3)
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-06-05
 **zone-id:** neptune_sechenov_complex, neptune_chelomey_ruins, neptune_lakeshore, neptune_babazina_hut, neptune_entry_hub, neptune_flooded, neptune_depot, neptune_railway, neptune_statue, neptune_cafeteria_whale, neptune_zoology, neptune_quarters, neptune_dolphin_rooms, neptune_sub_bay, neptune_open_water, neptune_block_b, neptune_city_of_dolphins, neptune_final_arena
 **parent chapter:** Enchantment Under the Sea DLC -- full DLC scope
 **zone type:** indoor-linear / indoor-branching / outdoor / open-world (underwater)
@@ -34,17 +34,9 @@ _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · e
 | `neptune_open_water` | Open underwater lake-bottom section | дно озера Лазурь | "stealth section", "Block B approach" | open-world (underwater) |
 | `neptune_block_b` | Block "B" / assembly shop & repair cabinets | Блок «Б», сборочный цех | "Eleanor/Samodelkin labs" | indoor-branching |
 | `neptune_city_of_dolphins` | City of Dolphins | город дельфинов | -- | indoor-linear |
-| `neptune_final_arena` | Final arena (Thalassophobia) | арена у главных ворот | -- | cutscene/arena |
+| `neptune_final_arena` | Final boss arena (Thalassophobia) | арена у главных ворот | "Moray fight" | cutscene/arena |
 
 [Confirmed: VGTimes EN/RU, ShowGamer, Fandom, cyber.sports.ru -- 2 languages]
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-Zone notes, gated by `warning_tiers.md` (boss names from enemy-tier 3):
-
-- `neptune_final_arena`: canonical name Final boss arena (Thalassophobia); alias "Moray fight"
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
 
 ---
 
@@ -86,9 +78,7 @@ Note: English translations are from VGTimes/ShowGamer RU walkthroughs. Quest 8 (
 
 Separate campaign from the main menu (own difficulty selection). Narratively picks up directly after Trapped in Limbo's ending (see the story note below). Story prerequisite is narrative continuity with DLC #2 and the base game "longer" ending; no save import required. Fully isolated save slot.
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-Entry-point story note (spoiler story, boss names from enemy-tier 3, `warning_tiers.md`): the DLC picks up with P-3 waking beside the damaged Twin hull; Katya pierces his glove and rides inside it, replacing CHAR-les.
+Entry-point story note (spoiler story): the DLC picks up with P-3 waking beside the damaged Twin hull; Katya pierces his glove and rides inside it, replacing CHAR-les.
 
 _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
@@ -101,26 +91,14 @@ _[Narrative prerequisite carries spoiler: dlc:enchantment-under-sea -- deliver s
 |---|---|---|---|---|---|---|---|
 | EutS-E0 | Main Menu | `neptune_sechenov_complex` | **DLC ENTRY POINT** | one-way | Own DLC / Atomic Pass | No | Flagged: DLC entry edge |
 | EutS-E1 | `neptune_sechenov_complex` | `neptune_chelomey_ruins` | story | one-way | Pick lock, descend | No | |
-| EutS-E2 | `neptune_chelomey_ruins` | `neptune_lakeshore` | story (Bumblebee robot) | one-way | see boss notes | No | |
+| EutS-E2 | `neptune_chelomey_ruins` | `neptune_lakeshore` | story (Bumblebee robot) | one-way | Robogirl boss | No | Robogirl fight (enemy-tier: 1) |
 | EutS-E3 | `neptune_lakeshore` | `neptune_babazina_hut` | story | one-way | Get Kuzmich shotgun | No | Arena wave |
 | EutS-E4 | `neptune_babazina_hut` | `neptune_entry_hub` | elevator | one-way | Baba Zina drop-off | Yes | Enter Neptune Complex |
 | EutS-E5 | `neptune_entry_hub` --> ... | Sequential interior zones | story | mostly one-way | Quest progression | varies | Mostly linear through Neptune zones |
-| EutS-E6 | `neptune_sub_bay` | `neptune_open_water` | airlock dive | one-way | Diving hatch | Yes | Stealth underwater (see boss notes) |
-| EutS-E7 | `neptune_city_of_dolphins` | `neptune_final_arena` | story | one-way | Reach gates | **Yes** | sub escape follows (see boss notes) |
+| EutS-E6 | `neptune_sub_bay` | `neptune_open_water` | airlock dive | one-way | Diving hatch | Yes | Stealth from MO-R4Y underwater |
+| EutS-E7 | `neptune_city_of_dolphins` | `neptune_final_arena` | story | one-way | Reach gates | **Yes** | Final boss (enemy-tier: 1 -- MO-R4Y); sub escape follows |
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-Boss notes for the edges above, gated by `warning_tiers.md` (existence from enemy-tier 2, names from enemy-tier 3):
-
-- EutS-E7: Final boss
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-- EutS-E2: Robogirl boss; Robogirl fight
-- EutS-E6: Stealth from MO-R4Y underwater
-- EutS-E7: Final boss (MO-R4Y)
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
+Boss identities at EutS-E2 and EutS-E7: enemy-tier: 1 -- do not name preemptively at enemy-tier: 0.
 
 ## NORA stations
 
@@ -139,13 +117,9 @@ The DLC's repair/upgrade vendors are **repair cabinets** named **Eleanor (Эле
 - **Thunderclap / Громовержец** -- electric hammer/flail hybrid; extracted from a NORA robot. Core melee/ranged hybrid weapon. Tied to DLC progression.
 - **KM-4 / KZMI-4 "Kuzmich" / «Кузьмич»** -- customizable double-barrel shotgun with grenade alt-fire. Obtained early (Baba Zina area).
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 **Glove abilities:**
 - **Whip** -- grapple hook; 3D mobility, pull to enemies/ledges, dodge. Core traversal and combat tool. Community rates it highly.
 - **Blaze / Загар** -- burning polymer fireballs; AoE; burns polymer growths blocking paths.
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
 
 All tied to DLC progression.
 [Confirmed: Steam/PSN store + reviews]
@@ -154,22 +128,10 @@ All tied to DLC progression.
 
 > **Reconciliation note (Polymorphs):** The pre-ingestion reddit sweep (F16) attributed Polymorphs to EutS. Deep research confirms Polymorphs (fire/ice-switching crystal humans) are introduced in **DLC #4 Blood on Crystal**, not EutS. Corrected per deep research.
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 ## Traversal
 
-Return to base-game-style FPS combat after the platformer DLC #2. Key new element: **Whip grapple-hook** for 3D mobility. Notable set-piece: **open underwater section** (`neptune_open_water`). The BioShock/Rapture atmosphere is a deliberate homage (Mundfish plays BioShock-like music on Neptune Complex entry).
+Return to base-game-style FPS combat after the platformer DLC #2. Key new element: **Whip grapple-hook** for 3D mobility. Notable set-piece: **open underwater section** (`neptune_open_water`) where the player must avoid the giant final boss creature -- you cannot fight it underwater; getting spotted means death. The BioShock/Rapture atmosphere is a deliberate homage (Mundfish plays BioShock-like music on Neptune Complex entry).
 [Confirmed: 2 languages]
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-The DLC's final boss creature is in the open underwater section (`neptune_open_water`).
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-In the open underwater section, avoid the final boss creature: you cannot fight it underwater, and getting spotted means death.
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 5 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
 
 ## Optional content registry
 
@@ -200,24 +162,16 @@ No notable soft-locks reported. PSNProfiles rates it 2/10 difficulty, 0 glitched
 
 Standalone campaign with its own save and arsenal. No documented weapon carry-over to the base game. [Single source / structural inference -- verify on first run]
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 ## Story connection
 
 [spoiler: dlc:enchantment-under-sea]
 
 Direct sequel to Trapped in Limbo. P-3 + Katya escape Limbo, traverse destroyed Chelomey, reunite with Granny Zina (Katya's mother) and Terentiy (from DLC #1), then dive to Neptune to recover the **Beta Connector rings** P-3 discarded in the base game. New allies: **Nikolai/Kolya** (modeled on and voiced by science-communicator Kyle Hill -- confirmed by game director Robert Bagratuni: "decided to involve the famous sci-pop influencer Kyle Hill, who gave his appearance and voice to one of the new characters of the DLC"), **the Hunter**, and **Nastya** (ichthyologist), plus repair-bot Samodelkin. Final boss: **MO-R4Y / Мурена** (designation МУР-8Н4). They escape by submarine; Katya is now in a Twin's body, setting up Blood on Crystal.
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 Note: designation "MOR-4Y/МУР-4Й" used in some community posts is wrong. Russian sources and Fandom wiki give **МУР-8Н4 / MO-R4Y "Мурена" (Moray)**.
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-**The Twins:** Ekaterina/Katya's consciousness was split by Sechenov into the Left and Right robotic ballerina Twins. By EutS, Katya has reassembled into P-3's glove (the "Blesna"/Teardrop) and later takes control of one surviving Twin body to gain firepower. [Deliver post-encounter on player request; enemy-tier: 3]
+**The Twins:** Ekaterina/Katya's consciousness was split by Sechenov into the Left and Right robotic ballerina Twins. By EutS, Katya has reassembled into P-3's glove (the "Blesna"/Teardrop) and later takes control of one surviving Twin body to gain firepower. [Deliver post-encounter on player request; enemy-tier: 1]
 [Confirmed: Fandom wiki, 2 languages]
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
 
 ## What makes EutS stand out
 
@@ -226,16 +180,8 @@ Return to spectacular base-game FPS combat after the divisive platformer DLC #2.
 
 ## Common confusions
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 - The final boss designation "MOR-4Y/МУР-4Й" used in some guides is wrong -- correct is МУР-8Н4 / MO-R4Y "Мурена" (Moray).
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 - Polymorphs appear in DLC #4 Blood on Crystal, NOT in EutS.
-
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
 - Zone prefix is `neptune_*`, not `triton_complex_*` (Triton is a sub-complex name).
 - Quest 8 English name uncertain: "Train Ticket" or "Travel Pass" -- verify in-game.
 
@@ -248,11 +194,7 @@ _source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · e
 
 ## Reddit sweep additions (2026-05-28)
 
-_source: Deep Research 2026-05-27 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
-
-**Moray boss (F18):** Final boss of EutS. Community consensus: hardest boss in the entire game including all DLCs. Primary threat: shockwave orb projectile bursts. Recommended loadout: Whip (fully upgraded) + horizontal shotgun mod. Sustained high mobility; dodge shockwave orbs as top priority. See `../npcs/bosses.md` Moray entry for full tactics (enemy-tier: 5 -- post-encounter only).
-
-_source: r/atomicheart/comments/1tkw1i0 (score 122, 0.94 ratio) · capture: manual_paste · confidence: medium · enemy-tier: 5 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
+**Moray boss (F18):** Final boss of EutS. Community consensus: hardest boss in the entire game including all DLCs. Primary threat: shockwave orb projectile bursts. Recommended loadout: Whip (fully upgraded) + horizontal shotgun mod. Sustained high mobility; dodge shockwave orbs as top priority. See `../npcs/bosses.md` Moray entry for full tactics (enemy-tier: 1 -- post-encounter only).
 
 **Thunderclap / "Spear" weapon (F20):** Deep research confirms Thunderclap/Громовержец as the EutS electric hammer. Community "Spear" nickname likely refers to Thunderclap's projectile throw. Extremely effective when fully upgraded -- near-one-shots enemies outside boss encounters. [identity reconciliation above; verify in-game]
 

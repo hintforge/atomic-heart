@@ -1,7 +1,6 @@
 # Nav — Localization Toolkit
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
 **research_run:** P2 (Compass/Deep Research 2026-05-08)
 **mechanism:** hybrid (open-world zones use map; indoor Complexes and Testing Grounds use landmark-only navigation)
 
@@ -26,20 +25,13 @@ When player-position confidence is low in any Complex or TG zone, ask any of:
 - "Is the lighting frost-blue, hot orange-red, or fluorescent white?"
 - "What kind of machines or equipment are nearest to you — boilers, a rail wagon, an animal tank, or a lathe?"
 
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
 ### Open-world zones
 
 - "What does your map show as the nearest named location — Arena, Boat Station, Kollektiv, Sechenov Research Center, Theater, Bridge, Infirmary, or Lighthouse?"
 - "Are you near a Volan tower (white spiral), a HAWK relay pole, a Testing-Ground hatch (blue mushroom bunker, drainage pipe, or pigsty hatch), or in open patrol territory?"
 - "Can you see the Motherland statue, the Worker-and-Kolkhoz-Woman statue, or the Kollektiv giant statue from where you are?"
 - "Is there a road, a lake, or a beach visible nearby?"
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
 - "Are robots actively patrolling, or has a HAWK relay overload disabled them in the area?"
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
 
 ---
 
@@ -54,11 +46,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 ### vavilov_maglev_tunnels
 - **Cable-car cab:** overturned, resting on broken track in the pit.
 - **Yellow-painted ledges:** climb markers on tunnel walls.
-
 - **Drill-bot patrol floor:** giant industrial robot with a rotating drill arm patrols here.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
-
 - **Operator-corpse niche:** small rubble-pile offshoot path off the main tunnel.
 
 ### vavilov_cable_cars
@@ -69,10 +57,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 ### vavilov_seed_bank
 - **PEC-4 birch silhouette:** massive central seed-storage chamber with a white birch electrical-power tree. _Disambiguation: the Distribution Hall has a separate PEC-4 — this one is the first silhouette visible and has no canister sockets._
 - **Loader-platform zipline:** orange industrial loader on an overhead cable.
-
 - **Upper catwalk:** laser-drone ambush before the stairs.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
 
 ### vavilov_birch_distribution_hall
 - **PEC-4 Birchtree altar:** central altar with four canister sockets at its base. _Disambiguation vs. Seed Bank birch: this one has the canister-socket ring._
@@ -90,10 +75,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 ### vavilov_pesticide_workshop
 - **Animal Tank console:** ring of cylindrical experiment tanks (cow, pig, chicken) with a matching console.
 - **PA-400 yellow rail wagon:** industrial rail car on a track through the workshop.
-
 - **Tunnel arena:** where a large mutant ambushes.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
 
 ### vavilov_cold_workshop
 - **Three frost-coated boilers in a row.** _Disambiguation vs. Hot Workshop: Cold = frost/blue lighting + visible breath particles; Hot = orange-red glow + heat haze._
@@ -140,27 +122,15 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 ### testing_ground_11
 - **Mannequin-Lab-Tech diorama room:** combat hidden among display dummies.
 
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
-
 ### testing_ground_12
 - **Beached-whale skeleton** visible at the entry beach.
 - **Candle-and-revolving-floor final puzzle** in the deepest section.
-
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
-
-- _enemy-tier: 3 note: mid-run boss encounter (Natasha rematch)_
-
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 3 · puzzle-tier: 0 · spoiler: story_
+- _enemy-tier: 2 note: mid-run boss encounter (Natasha rematch)_
 
 ### vdnh_atrium
 - **Reception desk** with a central statue holding a hammer in its raised hand.
 - **Icarus marble-tilt diorama** — tilt the table to roll a marble.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
 - **Tereshkova humanoid robot** at the far end.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
 
 ### vdnh_chelomey_floor
 - **Rocketry / Icarus exhibit dioramas.**
@@ -197,10 +167,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 - **21-button piston lock with bloody handprints** (E45 Blood Courier door).
 - **Surgical Lab #1** with a damaged MRI machine and a locker nearby.
 - **Ward beds** along the corridors.
-
 - _Disambiguation vs. vdnh_pavlov_floor: real hospital has functioning (if damaged) equipment, fluorescent lighting, ward signage, and hostile activity; VDNH floor has clean diorama beds and placards._
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
 
 ### pavlov_morgue
 - **Long body-storage drawer rows.**
@@ -208,14 +175,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 - **Second-floor combo door:** the combination puzzle gate before the exit.
 
 ### pavlov_surgical_lab
-- **Two inactive organic specimens in tubes** (do not shoot them — they activate if attacked).
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
-
-The inactive specimens in the Surgical Lab tubes are Plyusch.
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
-
+- **Two inactive Plyusch specimens in tubes** (do not shoot them — they activate if attacked).
 - **Distribution Center snap-puzzle door** in the corridor.
 
 ### lighthouse_beach
@@ -228,13 +188,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 
 ### academy_archive_room
 - **Three film reels/bobbins** — one nearby, two on the flanking stairs.
-
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
-
 - **Exit room** where Granny Zina appears. _spoiler: story_
-
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: story_
-
 
 ### chelomey_revisit
 - **Dark, depopulated plaza** — contrast with the bright prologue version.
@@ -260,24 +214,15 @@ Monorail Station · Arena · Boat Station (dock + lake) · Kollektiv Complex (gi
 | vavilov_seed_bank PEC-4 birch silhouette | vavilov_birch_distribution_hall PEC-4 birchtree | Distribution Hall birch has a **canister-socket ring at the base**; Seed Bank's is decorative. [C:3] |
 | vavilov_hot_workshop boiler row | vavilov_cold_workshop boiler row | Hot = orange-red glow + heat haze; Cold = frost/blue + visible breath particles. [C:3] |
 | vdnh_pavlov_floor whale exhibit | pavlov_hospital / pavlov_sanatorium | VDNH whale is **suspended in clear polymer in a glass case** (museum); Pavlov Complex has **operational ward beds, MRI machines, and bloody walls** — no preserved whale. [C:3] |
+| vdnh_vavilov_floor greenhouse exhibit | vavilov_seed_bank | VDNH version is a roped-off museum diorama with placards; real Seed Bank is full-scale, traversable, with hostile plant-mutants. [C:3] |
 | testing_ground_1 magnetic chamber | testing_ground_2 magnetic chamber | TG1 has only ceiling-magnet polarity; TG2 mixes ceiling + wall-mounted magnets and a button-platform. [C:3] |
 | testing_ground_6 revolving rooms | testing_ground_8 revolving rooms | TG6 valve indicators use dot counts (I/II/III/IIII); TG8 uses platform-switching combat puzzles + a hanging submarine. [C:3] |
+| testing_ground_9 candle-platform puzzle | testing_ground_12 candle-platform puzzle | TG9 candles activate slide-out platforms in a sprout-themed hall; TG12 candles control revolving floors with magnetic columns. [C:3] |
 | theater_stage ballerina puzzle hall | vdnh_drill_mode ballerina display | Theater hall has 4 numbered, posable statues + shadow wall; VDNH ballerinas are static museum exhibits. [C:3] |
 | sechenov_research_center_ext roof | lastochkin_theater_grounds arena | Research Center roof is **scaffolded sloping concrete** with a Volan terminal; Theater grounds is a **flat grassy arena with a monument**. [C:3] |
 | chelomey_city_prologue plaza | chelomey_revisit arena | Prologue = bright, populated, fountain + flags; Revisit = dark, depopulated, arena-ready. [C:3] |
 | forester_open_world Volan tower (SDC-2) | solnechnaya_open_world camera towers | SDC-2 Volan is the **only tall white spiral** in the forester zone; solnechnaya towers are shorter cylindrical platforms with spiral stairs. [C:3] |
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
-The rows that mention enemies are listed separately (enemies in a place from enemy-tier 1, `warning_tiers.md`):
-
-| Zone A landmark | Zone B landmark | Distinguishing detail |
-|---|---|---|
-| vdnh_vavilov_floor greenhouse exhibit | vavilov_seed_bank | VDNH version is a roped-off museum diorama with placards; real Seed Bank is full-scale, traversable, with hostile plant-mutants. [C:3] |
-| testing_ground_9 candle-platform puzzle | testing_ground_12 candle-platform puzzle | TG9 candles activate slide-out platforms in a sprout-themed hall; TG12 candles control revolving floors with magnetic columns. [C:3] |
 | pavlov_hospital wards | vdnh_pavlov_floor wards | Real hospital has **bloody handprints, hostile activity, and MRI machines**; VDNH version has **clean diorama beds and exhibit placards**. [C:3] |
-
-_source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confidence: medium-high per entry · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_
 
 ---
 
@@ -289,7 +234,7 @@ When the player's current zone is in open world and a single landmark hasn't pin
 - "Are you north or south of the long bridge with triangular supports (Pavlov Bridge)?"
 - "How many Volan towers are still unhacked in your current sector? Check your map."
 
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
+_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch_
 
 ---
 
@@ -298,18 +243,12 @@ _source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: w
 Use when zone can't be determined from a single landmark in any Complex or TG:
 
 1. "What is the floor type — tile, polymer pool, ventilation grating, grass/soil, carpet/wood?"
-
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
-
 2. "Are there Sprouts (zombie plants), Lab-Tech robots, or Mutants (flesh enemies) in this room?"
-
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 1 · puzzle-tier: 0 · spoiler: progression_
-
 3. "Do you see a NORA vending machine (woman-faced cabinet / red-fridge) within view? If yes, describe the chest beside it."
 4. "What is the dominant wall color — green-tinted (Algae/Pesticide), red (Theatre/Sechenov), white-tile (Pavlov/hospital), wood paneling (Forester Village/Granny hut)?"
 5. "Is there a save bench / safe-room marker visible on your HUD?"
 
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
+_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch_
 
 ---
 
@@ -319,4 +258,4 @@ _source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: w
 2. "Can you see the giant Plant 01 cooling tower in the distance, the sky-anchored HAWK balloon, or the Motherland statue?"
 3. "What is your alert level showing — 0, 1, or 2 in your HUD?"
 
-_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
+_source: P2 sandbox-side ingestion · added 2026-05-09 convergence · capture: web_fetch_

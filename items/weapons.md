@@ -2,7 +2,6 @@
 
 **status:** research-integrated (converged main + sandbox 2026-05-09; weapon trees from web sources 2026-05-12; live corrections 2026-05-13)
 **last_updated:** 2026-05-13
-**last_reconciled:** 2026-11-24
 **research_run:** P1 deep research 2026-05-08 (sandbox base) + P3 deep research 2026-05-09 (DLC + main-side achievement notes) + web-sourced weapon trees 2026-05-12 (TechRaptor, Fandom RU, IGN, GamingBolt, Reddit)
 
 ---
@@ -25,8 +24,7 @@ _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high �
 
 ### Achievement & blueprint discipline (read first)
 
-- **Lord of War achievement:** craft **12 distinct weapons**. Always-available as long as materials are collected; achievable by Ch.6 latest.
-_source: gameranx 448017, 100pguides — confirmed · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
+- **Lord of War achievement:** craft **12 distinct weapons**. Always-available as long as materials are collected; achievable by Ch.6 latest. _source: gameranx 448017, 100pguides — confirmed · capture: web_fetch · confidence: high_
 - **63 blueprints total** in the base game. All are **location-locked and missable if the zone's PoNR is crossed before pickup**. Operational rule: **clean each chapter's blueprints before crossing any permanent PoNR.**
 
 > **Cross-system dependency** — see `dependencies.md` DEP-004: Ch.9 "Sky's the Limit" trigger permanently locks all remaining open-world blueprint locations and all Lootyagin chests. DEP-002: TG8 MISSABLE (Ch.4 only, lockout edge E36) locks Fox blade, Zvezdochka lower blade, Swede extension, Dominator Vortex Transducer, MP Revolver-Type Bolt Frame (5 weapon mods total). DEP-003: TG12 MISSABLE (Ch.5 Hospital quest only) locks KS-23 Thermal Scope and Pashtet Polygon 12 mod.
@@ -281,7 +279,7 @@ _source: P1 deep research 2026-05-08 + live observation 2026-05-12 · capture: w
 | Electric | 6 Synthetic, 2 Supercon† | Heavy robotic units |
 
 †"Chem" = Chemistry/Chemicals; "Supercon" = Superconductors — web-source names, verify in-game.
-Enemy-class cartridge recommendations naming specific bosses are gated at enemy-tier: 3 (boss names and loadout, `warning_tiers.md`). Ask post-encounter.
+Enemy-class cartridge recommendations naming specific bosses are gated at enemy-tier: 1. Ask post-encounter.
 
 _source: Web sources 2026-05-12 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
 [The Loadout [16], Gameranx [17] — cartridge types confirmed; costs: medium (dual source)]
@@ -322,8 +320,7 @@ _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: medium
 
 Both DLC weapons are **DLC-scoped only** — they do not carry over to base-game saves. Weapon level cap in the DLC is **Level 2** (base game caps at Level 4).
 
-> **"Maximum Strength" achievement:** requires both DLC weapons fully upgraded — demands farming **energy modules** dropped by **"ostrich" two-power-element BEA-D variants**. Plan farming runs before completing the DLC, since post-completion access to BEA-Ds varies.
-_source: main P3 ingestion 2026-05-09 · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · spoiler: dlc:annihilation_instinct_
+> **"Maximum Strength" achievement:** requires both DLC weapons fully upgraded — demands farming **energy modules** dropped by **"ostrich" two-power-element BEA-D variants**. Plan farming runs before completing the DLC, since post-completion access to BEA-Ds varies. _source: main P3 ingestion 2026-05-09 · capture: web_fetch_
 > **Cross-system dependency** — see `dependencies.md` DEP-021: BEA-D ostrich → Energy Modules → Maximum Strength — confirmed across weapons.md, robots.md, bosses.md. Farm before the 7th bead.
 
 _source: Compass P3 deep research 2026-05-09 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation_instinct_
@@ -357,14 +354,7 @@ _source: Compass P3 deep research 2026-05-09 · capture: web_fetch · confidence
 ### Klusha (melee)
 
 - **Type:** Two-headed spear/oar (named for a large gull). Light attacks = fast double-hits. Heavy attack = downward harpoon thrust.
-- **Stats (qualitative):** Faster than Zvezdochka basic, lower per-hit damage. No stagger on light attacks (risky in duels with Mads). Best against BEA-D crowds.
-
-_source: Compass P3 deep research 2026-05-09 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation_instinct_
-
-- **Boss matchup:** weak vs the Colossus boss.
-
-_source: Compass P3 deep research 2026-05-09 · capture: web_fetch · confidence: medium · enemy-tier: 5 · puzzle-tier: 0 · category: mainline · spoiler: dlc:annihilation_instinct_
-
+- **Stats (qualitative):** Faster than Zvezdochka basic, lower per-hit damage. No stagger on light attacks (risky in duels with Mads). Best against BEA-D crowds; weak vs the Colossus boss.
 - **Special attacks:** One special — downward harpoon thrust (charge with RMB). Basic = light double-strike.
 - **Acquisition:** Picked up from impaled robot at hotel exit after dialog with NORA — first weapon of the DLC.
 - **Does not persist to base game.**
