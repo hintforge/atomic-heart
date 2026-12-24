@@ -16,7 +16,7 @@ _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high �
 
 **ALL open-world content — Polygons, Lootyagin chests, chirpers, corpses, Polygon blueprints — locks permanently** when you trigger "Sky's the Limit" quest in Ch.9. Every open-world item must be collected before that trigger.
 
-> **Cross-system dependency** — see `dependencies.md` DEP-004: Sky's the Limit locks all 12 Polygons, all 24 Lootyagin chests, and all open-world blueprint acquisitions permanently.
+> **Cross-system dependency** — see `dependencies.md` DEP-004: Sky's the Limit locks all eight Polygons, all 24 Lootyagin chests, and all open-world blueprint acquisitions permanently.
 
 **Latest safe window for open-world content = before Ch.9 "Sky's the Limit" trigger (post-Pavlov open world 2).**
 
@@ -35,8 +35,6 @@ Leave these for **Open World 2** (after Pavlov, Ch.7–8 window):
 - **Polygon 9** — camera hack after clearing sprout infestation (sewer boilers); single entry in village center. No Pavlov key required. [CORRECTED live 2026-05-16 — prior note "cookie-key door from Pavlov" was unsourced and wrong]
 - **Polygon 11** — accessible Ch.7+ only (post-bridge keycard)
 - **Polygon 12** — unlocks only after "Petrov of Opera" quest complete (post-Theatre)
-
-Polygons 3, 4, 5, 7: open; do them whenever convenient.
 
 > **Cross-system dependency** — see `dependencies.md` DEP-002: Polygon 8 (TG8) + all 5 weapon mods inside it permanently lock after Theater PoNR (edge E39). Must be completed during "Bug in the System" quest before entering the Theatre.
 

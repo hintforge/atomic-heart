@@ -298,6 +298,30 @@
    "y": 666.5,
    "via": "at Testing Ground 11",
    "approx": true
+  },
+  "100p:tg-12": {
+   "x": 3500.0,
+   "y": 985.5,
+   "via": "labelled icon at the right edge of the stitched map; checked against wotpack.ru's map picture for Testing Ground 12",
+   "approx": true
+  },
+  "100p:lootyagin-12-bronze": {
+   "x": 3500.0,
+   "y": 985.5,
+   "via": "at Testing Ground 12",
+   "approx": true
+  },
+  "100p:lootyagin-12-silver": {
+   "x": 3500.0,
+   "y": 985.5,
+   "via": "at Testing Ground 12",
+   "approx": true
+  },
+  "100p:lootyagin-12-gold": {
+   "x": 3500.0,
+   "y": 985.5,
+   "via": "at Testing Ground 12",
+   "approx": true
   }
  }
 }

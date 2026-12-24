@@ -9,10 +9,10 @@
 
 **Triggering "Sky's the Limit" quest (approaching the Lighthouse) permanently locks ALL open-world content.**
 
-> **Cross-system dependency** — see `dependencies.md` DEP-004: Sky's the Limit locks all 12 Polygons, all 24 Lootyagin chests, and all remaining open-world blueprint/chest locations permanently.
+> **Cross-system dependency** — see `dependencies.md` DEP-004: Sky's the Limit locks all eight Polygons, all 24 Lootyagin chests, and all remaining open-world blueprint/chest locations permanently.
 
 Before triggering this quest:
-- All 12 Polygons must be cleared
+- All eight Polygons must be cleared
 - All open-world Lootyagin chests (24 total) must be collected
 - All open-world chirpers and Talking Corpses must be scanned/interacted
 - All weapon blueprint acquisitions from open world completed
@@ -27,7 +27,7 @@ _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high �
 ## Pre-Lighthouse checklist
 
 Before triggering "Sky's the Limit":
-- [ ] Polygons 1–12: all cleared (check `optional_zones/polygons.md`)
+- [ ] Polygons 1, 2, 6, 8, 9, 10, 11, 12: all cleared (check `optional_zones/polygons.md`)
 - [ ] Lootyagin chests: all 24 (8 Polygons × 3 colors)
 - [ ] Chirpers: all 72 total collected across all zones
 - [ ] Talking Corpses: all 53 total across all zones

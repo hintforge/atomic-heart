@@ -2,12 +2,12 @@
  "format": "atomic-heart-collectible-catalog-1",
  "pulled": "2026-10-15",
  "source": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations (100pguides; third-party, not official) + its per-Testing-Ground walkthrough pages",
- "coverage": "All Chirpers, Talking Corpses, Talking Animals and Lootyagins as 100pguides lists them; Testing Grounds 1-12 from optional_zones/polygons.md. 'where' text is the source's own wording (typos kept), private reference only -- paraphrase before any corpus or public use.",
+ "coverage": "All Chirpers, Talking Corpses, Talking Animals and Lootyagins as 100pguides lists them; the eight Testing Grounds (1, 2, 6, 8-12) from optional_zones/polygons.md. 'where' text is the source's own wording (typos kept), private reference only -- paraphrase before any corpus or public use.",
  "counts": {
   "Chirper": 72,
   "Talking Corpse": 50,
   "Talking Animal": 3,
-  "Testing Ground": 12,
+  "Testing Ground": 8,
   "Lootyagin": 24
  },
  "entries": [
@@ -1753,51 +1753,6 @@
    "lootyagins": true
   },
   {
-   "id": "100p:tg-3",
-   "category": "Testing Ground",
-   "number": 3,
-   "location": "Testing Ground 3",
-   "open_world": true,
-   "where": "Open",
-   "window": "Ch.3+",
-   "failure": "always-available",
-   "notes": "Any time in Ch.5",
-   "access_100p": "",
-   "images": [],
-   "source_url": "optional_zones/polygons.md",
-   "lootyagins": false
-  },
-  {
-   "id": "100p:tg-4",
-   "category": "Testing Ground",
-   "number": 4,
-   "location": "Testing Ground 4",
-   "open_world": true,
-   "where": "Open",
-   "window": "Ch.3+",
-   "failure": "always-available",
-   "notes": "Any time in Ch.5",
-   "access_100p": "",
-   "images": [],
-   "source_url": "optional_zones/polygons.md",
-   "lootyagins": false
-  },
-  {
-   "id": "100p:tg-5",
-   "category": "Testing Ground",
-   "number": 5,
-   "location": "Testing Ground 5",
-   "open_world": true,
-   "where": "Open",
-   "window": "Ch.3+",
-   "failure": "always-available",
-   "notes": "Any time in Ch.5",
-   "access_100p": "",
-   "images": [],
-   "source_url": "optional_zones/polygons.md",
-   "lootyagins": false
-  },
-  {
    "id": "100p:tg-6",
    "category": "Testing Ground",
    "number": 6,
@@ -1815,21 +1770,6 @@
    ],
    "source_url": "https://www.100pguides.com/guides/atomic-heart-testing-ground-6-walkthrough-all-lootyagin-locations",
    "lootyagins": true
-  },
-  {
-   "id": "100p:tg-7",
-   "category": "Testing Ground",
-   "number": 7,
-   "location": "Testing Ground 7",
-   "open_world": true,
-   "where": "Open",
-   "window": "Ch.3+",
-   "failure": "always-available",
-   "notes": "Any time in Ch.5",
-   "access_100p": "",
-   "images": [],
-   "source_url": "optional_zones/polygons.md",
-   "lootyagins": false
   },
   {
    "id": "100p:tg-8",

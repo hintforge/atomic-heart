@@ -10,7 +10,7 @@ Optional testing chambers, side areas, and discrete optional locations.
 
 | File | Zone name | Zone IDs | Access window | Status |
 |---|---|---|---|---|
-| [`polygons.md`](polygons.md) | Testing Grounds 1–12 | `polygon_1` – `polygon_12` | Ch.3 to before Ch.9 "Sky's the Limit" | research-integrated |
+| [`polygons.md`](polygons.md) | Testing Grounds 1, 2, 6, 8–12 | `polygon_1` – `polygon_12` (no 3, 4, 5, 7) | Ch.3 to before Ch.9 "Sky's the Limit" | research-integrated |
 
 ## Access window key
 
@@ -20,4 +20,4 @@ Optional testing chambers, side areas, and discrete optional locations.
 
 ## Critical access note
 
-All 12 Polygons (Testing Grounds) and their Lootyagin chest rewards lock permanently when "Sky's the Limit" quest triggers in Ch.9. See `sections/ch9_lighthouse.md` for the pre-Lighthouse checklist.
+All eight Polygons (Testing Grounds) and their Lootyagin chest rewards lock permanently when "Sky's the Limit" quest triggers in Ch.9. See `sections/ch9_lighthouse.md` for the pre-Lighthouse checklist.

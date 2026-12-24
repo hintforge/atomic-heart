@@ -47,7 +47,7 @@ _source: Compass P2 deep research 2026-05-09 · capture: web_fetch · confidence
 - **Recurring question (RQ4):** "Will disabling the HAWK relay also disable the cameras?" -- Answer: yes, the HAWK relay overload disables ALL cameras AND ground robots in the sector for the cooldown duration. See `mechanics.md` HAWK Relay System section for the full step-by-step procedure.
 
 ### Polygon access (open world)
-All 12 Polygon entries are in open_world_main. See `optional_zones/polygons.md` for per-polygon gate lists. Active polygons with full Lootyagin sets: 1, 2, 6, 8, 9, 10, 11, 12. Polygons 3, 4, 5, 7 are not present in the shipping base game.
+All eight Polygon entries are in open_world_main. See `optional_zones/polygons.md` for per-polygon gate lists. They are 1, 2, 6, 8, 9, 10, 11 and 12, each with a full Lootyagin set. There is no 3, 4, 5 or 7.
 
 ## Live-observed points of interest (undocumented in corpus)
 

@@ -1,7 +1,7 @@
-# Optional Zones — Testing Grounds (Polygons 1–12)
+# Optional Zones — Testing Grounds (Polygons 1, 2, 6, 8–12)
 
 **status:** research-integrated
-**zone_ids:** `polygon_1` through `polygon_12`
+**zone_ids:** `polygon_1`, `polygon_2`, `polygon_6`, `polygon_8` through `polygon_12`
 **parent_zone:** `open_world_main`
 **access_window:** Ch.3 (post-train crash) to before Ch.9 "Sky's the Limit" trigger
 **failure_mode:** always-available within window; **permanently locked once Ch.9 "Sky's the Limit" triggers**
@@ -12,17 +12,18 @@
 > **Community note:** Testing Grounds are frequently skipped by players on first runs. Community strongly recommends completing them -- they are the primary source of weapon attachments (schematics) and are the fastest route to crafting resources. Skipping TGs is the most common cause of mid-game weapon-upgrade bottlenecks. At minimum: TG1 for attachments, TG8/TG12 before their missable windows close.
 > _source: r/atomicheart/comments/11tazdc + community consensus · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
-12 optional Polygon dungeons (Testing Grounds 1–12) in the open world. All are accessed from `open_world_main`. Inside Polygons, robots **do not respawn** — they stay dead.
+Eight optional Polygon dungeons (Testing Grounds 1, 2, 6, 8, 9, 10, 11 and 12) in the open world. All are accessed from `open_world_main`. Inside Polygons, robots **do not respawn** — they stay dead.
 
-**Lootyagin chests:** 8 of the 12 Polygons contain full sets of 3 chest tiers (bronze / silver / gold), totaling 24 chests for the "More Than Profit" achievement. The other 4 Polygons are smaller without full chest sets.
-
-**Note on Polygon count:** older Fandom + Steam guides cite 8 Polygons. The in-game map and 100% completion guides confirm **12 numbered Polygons**. Treat 12 as canonical.
-
-Numbers 3, 4, 5, 7 exist but are open-access (no unlock required). Numbers 3, 4, 5, 7 are in the base game but were absent from older guides that only documented the 8 locked Polygons.
+**Lootyagin chests:** each of the eight holds 3 chests (bronze / silver / gold), 24 in all for the "More Than Profit" achievement.
 
 _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-[Contradicted — community count disagrees; canonical source: 100pguides, altchar walkthroughs]
 [Confirmed: 5 sources, 2 langs — Fandom, walkthroughs.games, 100pguides, StopGame, gamesisart.ru]
+
+**There is no Testing Ground 3, 4, 5 or 7.** The numbers skip; nothing is missing from your map. The guides that go through them one by one list the same eight, and one says "eight" outright.
+_source: https://sportskeeda.com/esports/what-testing-grounds-atomic-heart-work , https://vgtimes.ru/guides/95544-prohozhdenie-vseh-poligonov-v-atomic-heart-kak-popast-vnutr-reshit-golovolomki-i-poluchit-uluchsheniya.html 2026-12-24 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 2 languages]
+
+The installed game still holds unused level files for 3, 4 and 7 and for 13 to 16; the file for 5 sits in an add-on's folder. No guide read shows a way into any of them.
+_source: AtomicHeart/Content/Paks (file list of the installed game) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ## Polygon access conditions and recommended timing
 
@@ -30,11 +31,7 @@ _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high �
 |---|---|---|---|---|---|
 | **Polygon 1** | `testing_ground_1` | Volan camera hack (white spiral staircase tower → aim at blue-roof bunker hatch) | Ch.3+ | always-available | Do at VDNH outdoor (Ch.3) or early Ch.5. NW of arena. |
 | **Polygon 2** | `testing_ground_2` | Volan camera hack (camera tower opens sewer pipe entrance near Boat Station) | Ch.3+ | always-available | Do in Ch.5 |
-| **Polygon 3** | `testing_ground_3` | Open | Ch.3+ | always-available | Any time in Ch.5 |
-| **Polygon 4** | `testing_ground_4` | Open | Ch.3+ | always-available | Any time in Ch.5 |
-| **Polygon 5** | `testing_ground_5` | Open | Ch.3+ | always-available | Any time in Ch.5 |
 | **Polygon 6** | `testing_ground_6` | Volan camera hack (camera tower across the lake) | Ch.3+ | always-available | One of the easier TGs. Do in Ch.5. |
-| **Polygon 7** | `testing_ground_7` | Open | Ch.3+ | always-available | Any time in Ch.5 |
 | **Polygon 8** | `testing_ground_8` | "Bug in the System" started (CONFIRMED — 3 Volan/camera unlocks only become interactable once mission is active; NOT freely accessible) | Ch.5–8 | **⚠️ MISSABLE** — must complete before E36 (Theater interior entry). "Petrov flees" cutscene (E35) does NOT close TG8 — confirmed live 2026-05-12. | Do while "Bug in the System" is active, before entering the Theater interior. See `puzzles/combination_locks.md` for three-Volan method. |
 | **Polygon 9** | `testing_ground_9` | HAWK reactivation (clear sprout infestation via 4 sewer boilers via manhole) + camera hijack reveals shack near Lenin statue | Ch.3+ | always-available | Candle-throwing platform puzzle inside. NORA booth present. Kollektiv village area. |
 | **Polygon 10** | `testing_ground_10` | Volan camera tower hack | Ch.5 | always-available | One of the easier TGs. |
