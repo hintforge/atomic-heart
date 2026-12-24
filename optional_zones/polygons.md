@@ -101,12 +101,12 @@ Several weapon upgrade mods are locked behind specific Polygon completions:
 | Pashtet Ergonomic Handle | Polygon 9 | Gold chest — confirmed live 2026-05-16 |
 | Kalash Electromagnetic Polarizer | Polygon 9 | Gold chest — confirmed live 2026-05-16 |
 | KS-23 Collimator | Polygon 9 | Bronze chest — confirmed live 2026-05-16 |
-| Pashtet Reflex Blade | Polygon 12 | Gold (shared with Electro Energy Vampire Module) — confirmed P4 |
+| Pashtet Reflex Blade | Polygon 12 | Gold (shared with Electro Energy Vampire Module) — confirmed |
 | KS-23 Thermal Scope | Polygon 12 | **Bronze** chest — corrected from "Gold" (prior P4 error); confirmed live in-game map hover 2026-05-21 |
 | Kalash Thermal Scope (Thermal Imager) | Polygon 2 | Gold chest — confirmed live in-game hover 2026-05-18 |
 | Kalash Collimator Sight | Polygon 6 |
 | Kalash Extended Mag | Polygon 10 | Bronze chest — confirmed live 2026-05-13 |
-| Electro Energy Vampire Module | Polygon 12 | Gold (shared with Pashtet Reflex Blade) — confirmed P4 |
+| Electro Energy Vampire Module | Polygon 12 | Gold (shared with Pashtet Reflex Blade) — confirmed |
 | Electro EMP Generator | NOT a Polygon mod | Vavilov Complex, Seed Bank saferoom (right side upon entry, large chest) — confirmed P4 [C:2: Gameranx, The Nerd Stash] |
 | Electro Electromagnetic Emitter (chain-arc) | Polygon 6 | Chest tier unverified — confirmed P4 (medium confidence) |
 | Fat Boy Revolver Loading Module (Revolver Barrel) | Polygon 12 | Silver (shared with Kalash Electrokinetic Stock) — confirmed P4 [C:3: TechRaptor, AltChar, Pro Game Guides] |

@@ -116,9 +116,9 @@ _source: Web sources 2026-05-12 + P1 2026-05-08 · capture: web_fetch · confide
 
 | Slot | Modification | Effect | Source |
 |---|---|---|---|
-| Special attack | ⭐ Blade Flight | Ranged blade-throw projectile | **Hot Workshop Breakroom** (Vavilov) — confirmed P4: 2 location-organized sources |
-| Special attack | Magnetic Field Generator | Secondary modifier — separate mod, separate location | **Algae Workshop saferoom** (Vavilov Seed Bank safe room) — confirmed P4: 2 location-organized sources. **NOT the same room as Blade Flight.** P1 conflation resolved. |
-| Blade | Reflex Blade | Increased attack speed and crit | **Polygon 12** Gold (shared with Electro Energy Vampire Module) — confirmed P4 |
+| Special attack | ⭐ Blade Flight | Ranged blade-throw projectile | **Hot Workshop Breakroom** (Vavilov) — confirmed: 2 location-organized sources |
+| Special attack | Magnetic Field Generator | Secondary modifier — separate mod, separate location | **Algae Workshop saferoom** (Vavilov Seed Bank safe room) — confirmed: 2 location-organized sources. **NOT the same room as Blade Flight.** P1 conflation resolved. |
+| Blade | Reflex Blade | Increased attack speed and crit | **Polygon 12** Gold (shared with Electro Energy Vampire Module) — confirmed |
 | Handle | Ergonomic Handle | Reduces special attack recharge | Default / NORA |
 
 _source: Web sources 2026-05-12 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · spoiler: none_
@@ -222,7 +222,7 @@ _source: Web sources 2026-05-12; acquisition locations confirmed P4 2026-05-14 �
 
 ---
 
-### Fox _(P1 data only — P1 data only)_
+### Fox
 
 | Slot | Modification | Effect | Source |
 |---|---|---|---|
@@ -235,7 +235,7 @@ _source: P1 deep research 2026-05-08 · capture: web_fetch · confidence: high �
 
 ---
 
-### Snowball _(P1 data only — P1 data only)_
+### Snowball
 
 | Slot | Modification | Effect | Source |
 |---|---|---|---|

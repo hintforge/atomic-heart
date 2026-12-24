@@ -836,7 +836,7 @@ _source: r/atomicheart/comments/11tazdc (community chirper discussion) · captur
 - **enemy-tier:** 0
 - **puzzle-tier:** 0
 - **spoiler:** progression
-- **notes:** Limbo apple locations are not documented in current corpus (not covered in P1-P4 research). Needs targeted fetch. [C:1]
+- **notes:** Limbo apple locations are not documented in current corpus (not covered). Needs targeted fetch. [C:1]
   **Platform note (PS5 only):** Community reports a PS5-specific bug where the apple counter resets to 0 after re-entering Limbo, requiring all apples to be collected in a single session per Limbo visit. Not applicable to PC.
   _source: r/atomicheart/comments/11tazdc (PS5 counter bug report) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: progression_
 

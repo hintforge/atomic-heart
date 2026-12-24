@@ -335,7 +335,7 @@ _source: Compass/Deep Research 2026-05-08 (P2) · capture: web_fetch · confiden
 | theater_control_room — Engineer code door | Engineer's password (on paper near Engineer's body) | lastochkin_theater_int — Coat Check | Yes | [C:5] | Code → `../puzzles/combination_locks.md` |
 | theater_stage — ballerina hall exit gate | Knowledge puzzle: pose 4 statues in specific ballet positions (shadow wall hint in corridor) | theater_stage corridor | Yes | [C:5] | Not item-keyed. Solution → `../puzzles/combination_locks.md` |
 
-### E05 / E15 / E45 Verification (P2 confirmed)
+### E05 / E15 / E45 Verification (confirmed)
 
 - **E05 Maglev Tunnels restart panel:** Code = 3-dot upside-down "C" in upper-left disc quadrant. **One-time — not re-lockable** (lever pull permanently restores cable-car power). [C:5/2]
 - **E15 Train ticket:** Telemail post office is in **forester_open_world** (two-story building with fire engine, south-southwest of Lesnaya along the main road). Rooftop corpse (via second-floor window + polymer swim) holds the **valid monthly pass**. Lower-right statue-base corpse holds an **expired ticket** the conductor refuses. [C:5/2] [translated from: Russian]
