@@ -124,7 +124,7 @@ The DLC's repair/upgrade vendors are **repair cabinets** named **Eleanor (Эле
 All tied to DLC progression.
 [Confirmed: Steam/PSN store + reviews]
 
-> **Reconciliation note (Reddit sweep vs deep research):** The pre-ingestion reddit sweep (F20) mentioned a "Spear weapon" for EutS. Deep research confirms two weapons only (Thunderclap and Kuzmich); no separate Spear documented. "Spear" may be a community nickname for Thunderclap (the flail/hammer can be thrown as a projectile). The deep research is authoritative; treat "Spear = Thunderclap" as working hypothesis until in-game verification. [Single source for Spear identity -- verify]
+> **No spear in this DLC.** It adds two weapons, Thunderclap and Kuzmich. The overpowered "spear" that players praise is most likely Klusha in DLC #4; see `../items/weapons.md`.
 
 > **Reconciliation note (Polymorphs):** The pre-ingestion reddit sweep (F16) attributed Polymorphs to EutS. Deep research confirms Polymorphs (fire/ice-switching crystal humans) are introduced in **DLC #4 Blood on Crystal**, not EutS. Corrected per deep research.
 
@@ -196,7 +196,7 @@ Return to spectacular base-game FPS combat after the divisive platformer DLC #2.
 
 **Moray boss (F18):** Final boss of EutS. Community consensus: hardest boss in the entire game including all DLCs. Primary threat: shockwave orb projectile bursts. Recommended loadout: Whip (fully upgraded) + horizontal shotgun mod. Sustained high mobility; dodge shockwave orbs as top priority. See `../npcs/bosses.md` Moray entry for full tactics (enemy-tier: 1 -- post-encounter only).
 
-**Thunderclap / "Spear" weapon (F20):** Deep research confirms Thunderclap/Громовержец as the EutS electric hammer. Community "Spear" nickname likely refers to Thunderclap's projectile throw. Extremely effective when fully upgraded -- near-one-shots enemies outside boss encounters. [identity reconciliation above; verify in-game]
+**Thunderclap** (Громовержец) is this DLC's electric hammer, with a longer-reaching second attack. The "near-one-shots everything" praise belongs to the spear in DLC #4, not to this weapon.
 
 _source: r/atomicheart/comments/1tkw1i0 (score 122, 0.94 ratio) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
 

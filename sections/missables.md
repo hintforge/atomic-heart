@@ -88,7 +88,7 @@ Crystal figurines provide permanent buffs. All 11 must be collected in one run f
 | Fluffy Easter Egg room | Secret room | `boc_crystal_residential_1` | After polymer key obtained | Code "X" on outhouse lock; wall to the left; see `../nav/blood_on_crystal.md` |
 | Better Late Than Never | Secret room | Post-art-gallery arena | After fight | Pyramid/numeric code from wall mural + PEAR terminal emails; dolphin figurine inside |
 | Secret Meeting room | Secret room | Burnt save room area | Mid-late Crystal | Answer PEAR terminal questions → get key |
-| "Life After Life" | Achievement | `boc_crystal_residential_2` | Validol mission | Kill zero of the 3 crystal humans during the Validol quest; any kill voids it |
+| "Validol's Our Bro" (during the mission "Life After Life") | Achievement | `boc_crystal_residential_2` | Validol mission | Kill zero of the 3 crystal humans during the Validol quest; any kill voids it |
 
 ### BoC Missable Achievements Summary
 
