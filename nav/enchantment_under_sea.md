@@ -196,7 +196,7 @@ Return to spectacular base-game FPS combat after the divisive platformer DLC #2.
 
 **Moray boss (F18):** Final boss of EutS. Community consensus: hardest boss in the entire game including all DLCs. Primary threat: shockwave orb projectile bursts. Recommended loadout: Whip (fully upgraded) + horizontal shotgun mod. Sustained high mobility; dodge shockwave orbs as top priority. See `../npcs/bosses.md` Moray entry for full tactics (enemy-tier: 1 -- post-encounter only).
 
-**Thunderclap** (Громовержец) is this DLC's electric hammer, with a longer-reaching second attack. The "near-one-shots everything" praise belongs to the spear in DLC #4, not to this weapon.
+**Thunderclap** (Громовержец) is this DLC's electric hammer, with a longer-reaching second attack. The "near-one-shots everything" praise most likely belongs to another weapon, not to this one (inferred; see the last section of `items/weapons.md`).
 
 _source: r/atomicheart/comments/1tkw1i0 (score 122, 0.94 ratio) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment-under-sea_
 

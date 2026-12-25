@@ -395,7 +395,7 @@ _source: Compass P3 deep research 2026-05-09 · capture: web_fetch · confidence
 
 ## The "spear" players rave about (Blood on Crystal) -- most likely Klusha
 
-_source: r/atomicheart/comments/1tnqu48 (score 29, 0.94 ratio; comments by TheFurtivePhysician score 9, Klonk_Ol score 5, OP confirmation) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment_under_sea_
+_source: r/atomicheart/comments/1tnqu48 (score 29, 0.94 ratio; comments by TheFurtivePhysician score 9, Klonk_Ol score 5, OP confirmation) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:blood_on_crystal_
 
 **Which weapon it is:** the thread never names it. Klusha is the only two-headed spear among the add-on weapons, it returns in DLC 4 (Blood on Crystal) with its own upgrades, and the thread fights polymorphs, which appear only there. Thunderclap, the other guess, is described everywhere as a hammer. [Inferred 2026-12-25; no source says "the spear is Klusha" in words, and Klusha's own entry above does not mention a throw]
 
@@ -405,7 +405,7 @@ _source: r/atomicheart/comments/1tnqu48 (score 29, 0.94 ratio; comments by TheFu
 
 **Upgrade priority:** Max upgrade it as early as possible in DLC 4 -- the throw ability is the payoff. Until maxed, the weapon is more normal.
 
-_source: r/atomicheart/comments/1tnqu48 · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:enchantment_under_sea_
+_source: r/atomicheart/comments/1tnqu48 · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:blood_on_crystal_
 
 ---
 
