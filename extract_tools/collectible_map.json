@@ -9,12 +9,12 @@
  "coords": {"kind": "pixels", "positions": "extract_tools/map_positions.json"},
  "numbering": {"mode": "source"},
  "categories": [
-  {"category": "Chirper", "letter": "C", "name": "Chirper (Neuromed audio log)", "color": [110, 200, 255], "title": "{cat_short} #{number}"},
-  {"category": "Talking Corpse", "letter": "D", "name": "Talking corpse", "color": [190, 150, 255], "title": "{cat_short} #{number}"},
-  {"category": "Talking Animal", "letter": "A", "name": "Talking animal", "color": [255, 175, 90], "title": "{cat_short} #{number}"},
-  {"category": "Testing Ground", "letter": "T", "name": "Testing Ground", "color": [255, 210, 90], "shape": "square",
+  {"category": "Chirper", "letter": "C", "icon": "radio", "name": "Chirper (Neuromed audio log)", "color": [110, 200, 255], "title": "{cat_short} #{number}"},
+  {"category": "Talking Corpse", "letter": "D", "icon": "corpse", "name": "Talking corpse", "color": [190, 150, 255], "title": "{cat_short} #{number}"},
+  {"category": "Talking Animal", "letter": "A", "icon": "paw", "name": "Talking animal", "color": [255, 175, 90], "title": "{cat_short} #{number}"},
+  {"category": "Testing Ground", "letter": "T", "icon": "archway", "name": "Testing Ground", "color": [255, 210, 90],
    "title": "Testing Ground {number}", "where_label": "How to open it"},
-  {"category": "Lootyagin", "letter": "L", "name": "Lootyagin chest", "color": [120, 230, 200],
+  {"category": "Lootyagin", "letter": "L", "icon": "chest", "name": "Lootyagin chest", "color": [120, 230, 200],
    "code": "{letter}{number}{tier:.1}", "title": "Lootyagin chest, {tier!l}, Testing Ground {number}", "where_label": "How to get it",
    "orbit": {"field": "tier", "slots": {"Bronze": -1, "Silver": 0, "Gold": 1}, "scale": 0.85}}
  ],
@@ -52,7 +52,7 @@
  "style": {"sidebar_width": 360, "map_bg": "#16191e", "code_min_width": 42},
  "text": {
   "title": "Atomic Heart collectible map",
-  "subtitle": "Open world stitched from in-game map screenshots. Codes follow the 100pguides numbering: C = Chirper, D = talking corpse, A = talking animal, T = Testing Ground (square), L = Lootyagin chest (L8G = Testing Ground 8, gold), drawn above its Testing Ground. Green ring and tick = taken; a dashed outline means the position is approximate. Scroll or pinch to zoom, drag to pan. Click a dot to see what it is; mark it taken in the side panel (Mark taken button or the list tick boxes). Items with no spot on this map are in the list, grouped by place.",
+  "subtitle": "Open world stitched from in-game map screenshots. Codes follow the 100pguides numbering: C = Chirper, D = talking corpse, A = talking animal, T = Testing Ground, L = Lootyagin chest (L8G = Testing Ground 8, gold), drawn above its Testing Ground. Green tick = taken; a dashed ring means the position is approximate. Scroll or pinch to zoom, drag to pan. Click an icon to see what it is; mark it taken in the side panel (Mark taken button or the list tick boxes). Items with no spot on this map are in the list, grouped by place.",
   "credit": "Item list, numbering and location text: 100pguides, \"Atomic Heart All Collectible Locations\" and its Testing Ground walkthroughs. Map picture: in-game map screenshots from the same guide. Third party, for your own use. Sectors are named after the nearest HAWK, as that guide does.",
   "source_link": "Source entry on 100pguides"
  },
