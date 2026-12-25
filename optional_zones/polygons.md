@@ -57,10 +57,6 @@ _source: goha.ru, mvideo.ru — 3 sources EN+RU · capture: web_fetch · confide
 
 > **Cross-system dependency** — see `dependencies.md` DEP-005: HAWK relay disable is the shared precondition for both Polygon entry and open-world farming. DEP-002: Polygon 8 chests contain 5 weapon mods — MISSABLE, Ch.4 only window. DEP-003: Polygon 12 gold chest contains 2 weapon mods — MISSABLE, Ch.5 Hospital quest only. DEP-004: Ch.9 "Sky's the Limit" permanently locks all remaining Polygons. DEP-006: TG gold chests contain weapon mod blueprints (and potentially Composite material) — missing them blocks upgrades.
 
-## Polygon 6 and 8 — extended content
-
-Community reports Polygons 6 and 8 are the only ones with a "5-chest" content extension beyond the standard bronze/silver/gold set. Confirm via 100pguides.
-
 ## Reward Tables
 
 Bronze/silver/gold Lootyagin chest contents for confirmed Polygons. Unconfirmed TGs: fill from in-game observation or add post-play.
