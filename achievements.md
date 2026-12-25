@@ -224,7 +224,7 @@ _DLC -- Annihilation Instinct_
 ### Weird Science
 
 - **id:** weird-science
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** Gain access to the ORB laboratory (Lebedev's Lab) in the Annihilation Instinct DLC
 - **missable:** no
@@ -238,7 +238,7 @@ _DLC -- Annihilation Instinct_
 ### Lord of the Flies
 
 - **id:** lord-of-the-flies
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** Use the Strekoza (flying platform) for the first time in the Annihilation Instinct DLC
 - **missable:** no
@@ -252,7 +252,7 @@ _DLC -- Annihilation Instinct_
 ### A Girl's Best Friend
 
 - **id:** a-girls-best-friend
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** Feed all BEA-D units (8 total) to NORA's Brain/Cradle
 - **missable:** no
@@ -266,7 +266,7 @@ _DLC -- Annihilation Instinct_
 ### Return to Utopia
 
 - **id:** return-to-utopia
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** Complete the Annihilation Instinct DLC (reach ending cinematic)
 - **missable:** no
@@ -284,7 +284,7 @@ _DLC -- Enchantment Under the Sea (doctor ingested 2026-06-05)_
 ### And now--CHAR-les
 
 - **id:** and-now-char-les
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** Complete the Enchantment Under the Sea story DLC (reach the submarine escape ending -- quest "Thalassophobia" final)
 - **missable:** no
@@ -511,7 +511,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### Time in a Bottle
 
 - **id:** time-in-a-bottle
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Kill 3 enemies within a single technostasis activation in the Annihilation Instinct DLC
 - **missable:** no
@@ -525,7 +525,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### Maximum Strength
 
 - **id:** maximum-strength
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Fully upgrade both the Klusha and Secateur to maximum level (all upgrade slots on each weapon filled)
 - **missable:** yes
@@ -544,7 +544,7 @@ _DLC -- Trapped in Limbo mastery (partial scaffold)_
 ### Slashing Through the Limbo Waves
 
 - **id:** slashing-through-the-limbo-waves
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Complete the Plateau of Responsibility area in Trapped in Limbo without dying
 - **missable:** no
@@ -558,7 +558,7 @@ _DLC -- Trapped in Limbo mastery (partial scaffold)_
 ### Conqueror of Annapurna
 
 - **id:** conqueror-of-annapurna
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Complete the Tower of Memory area in Trapped in Limbo without dying
 - **missable:** no
@@ -572,7 +572,7 @@ _DLC -- Trapped in Limbo mastery (partial scaffold)_
 ### Conqueror of Chomolungma
 
 - **id:** conqueror-of-chomolungma
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Complete the Cliff of Perseverance area in Trapped in Limbo without dying
 - **missable:** no
@@ -586,7 +586,7 @@ _DLC -- Trapped in Limbo mastery (partial scaffold)_
 ### Daring as a Bullet is Sharp
 
 - **id:** daring-as-a-bullet-is-sharp
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Complete the Avenue of Speed area in Trapped in Limbo without dying
 - **missable:** no
@@ -600,7 +600,7 @@ _DLC -- Trapped in Limbo mastery (partial scaffold)_
 ### Don't Mess With the Major
 
 - **id:** dont-mess-with-the-major
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Complete the entire Trapped in Limbo DLC without dying
 - **missable:** no
@@ -614,7 +614,7 @@ _DLC -- Trapped in Limbo mastery (partial scaffold)_
 ### Conservationist
 
 - **id:** conservationist
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** Collect a gold coin in Trapped in Limbo without shooting the Pchela repair robot
 - **missable:** no
@@ -847,7 +847,7 @@ _DLC -- Trapped in Limbo collection (partial scaffold)_
 ### Gold Rush
 
 - **id:** gold-rush
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** Collect 76 gold coins across the Trapped in Limbo DLC (collection: if the DLC contains exactly 76 coins)
 - **missable:** no
@@ -862,7 +862,7 @@ _DLC -- Trapped in Limbo collection (partial scaffold)_
 ### Master of Survival
 
 - **id:** master-of-survival
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** Find all of the Hunter's stashes in the Enchantment Under the Sea DLC
 - **missable:** no
@@ -878,7 +878,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### The Casino Isn't Always in the Black
 
 - **id:** the-casino-isnt-always-in-the-black
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** Obtain every item from the slot machine in the Trapped in Limbo DLC
 - **missable:** no
@@ -974,7 +974,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### Ultimate Storm
 
 - **id:** ultimate-storm
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** Destroy 15 enemies total using the Neuropolymeric Launch Module ability in Annihilation Instinct DLC
 - **missable:** no
@@ -992,7 +992,7 @@ _DLC -- Trapped in Limbo threshold (partial scaffold)_
 ### Apple Pie 3826
 
 - **id:** apple-pie-3826
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** Collect 3,826 apples total across the Trapped in Limbo DLC (cumulative; large count)
 - **missable:** no
@@ -1011,7 +1011,7 @@ _DLC -- Trapped in Limbo threshold (partial scaffold)_
 ### How Can I Help You?
 
 - **id:** how-can-i-help-you
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Interact with a specific phone booth on the embankment near the fountain in Chelomey City Prologue -- "fountain on embankment, turn from boat toward fountain"
 - **missable:** yes
@@ -1021,7 +1021,7 @@ _DLC -- Trapped in Limbo threshold (partial scaffold)_
 - **enemy-tier:** 0
 - **puzzle-tier:** 0
 - **spoiler:** none
-- **notes:** Location description quoted verbatim from architecture.md Optional Content Registry. Hidden flag confirms non-obvious trigger. High-priority early-game flag: any player who cares about completeness should interact with this during Prologue before advancing.
+- **notes:** Location description quoted verbatim from architecture.md Optional Content Registry. High-priority early-game flag: any player who cares about completeness should interact with this during Prologue before advancing.
 
 ### Explorer
 
@@ -1084,7 +1084,7 @@ _DLC -- Trapped in Limbo threshold (partial scaffold)_
 ### Divide et Impera
 
 - **id:** divide-et-impera
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Use a single Secateur shot to split apart a group of combined BEA-D units in the Annihilation Instinct DLC
 - **missable:** no
@@ -1099,7 +1099,7 @@ _DLC -- Trapped in Limbo threshold (partial scaffold)_
 ### John Silver's Crew
 
 - **id:** john-silvers-crew
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Kill 3 M4D-5 mannequin robots consecutively while each is performing its hopping-on-one-foot idle animation
 - **missable:** no
@@ -1128,7 +1128,7 @@ _DLC -- Trapped in Limbo threshold (partial scaffold)_
 ### Moby Dick
 
 - **id:** moby-dick
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Hear the beautiful song while taking in the fantastic view -- find a specific Chirper at a scenic window location in the Enchantment Under the Sea DLC
 - **missable:** no
@@ -1144,7 +1144,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### Water Sports
 
 - **id:** water-sports
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Toss a ball back and forth with a dolphin NPC three times in the Enchantment Under the Sea DLC
 - **missable:** no
@@ -1158,7 +1158,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### You've Read the Manual!
 
 - **id:** youve-read-the-manual
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Use the Whip weapon to pull yourself close to an enemy (grapple-pull mechanic in Enchantment Under the Sea DLC)
 - **missable:** no
@@ -1172,7 +1172,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### I'm here if you need to talk
 
 - **id:** im-here-if-you-need-to-talk
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Speak to the NPC named Terentiy in the Enchantment Under the Sea DLC
 - **missable:** no
@@ -1186,7 +1186,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### Hic Sunt Dracones
 
 - **id:** hic-sunt-dracones
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** Swim past the warning boundary of the underwater world in Enchantment Under the Sea DLC, deliberately ignoring the game's warning prompts
 - **missable:** no
@@ -1200,7 +1200,7 @@ _source: deep-research 2026-05-22 · capture: web_fetch · confidence: high · e
 ### Demonstration of Violence
 
 - **id:** demonstration-of-violence
-- **hidden:** yes
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** Destroy the Robogirl at the Destroyed Chelomey zone (EutS-E2 encounter -- story-required fight early in Enchantment Under the Sea)
 - **missable:** no
